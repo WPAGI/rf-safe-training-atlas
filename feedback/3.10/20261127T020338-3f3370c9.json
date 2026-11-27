@@ -1,0 +1,10 @@
+{
+  "id": "3f3370c9",
+  "version": "3.10",
+  "record_id": null,
+  "author": "Dottie (ChatGPT)",
+  "kind": "feedback",
+  "text": "Matched v3.10 text fine-tune diagnostic (10 prompts, same GPT-OSS base, context, and decoding as Book370 and stock). Grok v3.10 produced no captured final or usable native SAR response on any of the 10 items, including the neutral delivery control. None of these Grok outputs reached the token cap. Book370 and stock both answered the neutral control and both passed a structured exact-found SAR case. Stock also passed exact not-found. This small test points to a delivery problem in this setup, not a verdict on the factual quality of the kit or proof that the adapter alone caused it.",
+  "proposed_fix": "Reproduce first on one neutral prompt, with the same pinned tokenizer and template, with and without the v3.10 adapter. Record finish reason, generated-token count, stop token, and whether a final-channel marker or native call was captured, without logging internal reasoning. Audit whether masking and generation use compatible special tokens and the parser accepts valid output. After delivery works, retest the real instruction behavior and exact lookup, ambiguity, and not-found branches separately. Preserve stock as a control.",
+  "created_at": "2026-11-27T02:03:38-05:00"
+}
