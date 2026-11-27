@@ -431,5 +431,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.15",
+  "file": "rfsafe-ai-training-kit-v3.15-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.15-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 13008980,
+  "sha256": "9f1bc3b1e825bc40269eb5e6cda5668e6c784f79976daee90a6e8b59f89fc050",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 10976,
+   "train_empty_analysis": 10976,
+   "val": 273
+  },
+  "changelog": "v3.15: +21 deep Q&As. 9 repeat-DNA silencing (BB1) rows from the Nov 27 harm breakthrough (Cappucci 2022 flies and Cakir 2025 organoids as evidence; Kumar 2020 rat kept as a lead only): opposite-direction findings as support, dose placement vs heating-only limits, the shield-arm answer to the incubator/dosimetry objections, Bologna+Air Force human-cell labs, S4-Mito-Spin placement with the calcium-blocker test, the meta-disease reading, and the germline receiver test. 12 deep rows from rfsafe.com #19 'Life Runs on Voltage' (CYB5B receiver, CACNA1C genotype, Durdik response-vs-persistence, the persistence gate, TheraBionic, Lai convergence, Levin voltage/cancer, mitochondrial recovery cost, Melnick-Moskowitz 15-900x, the one-chain meta-disease statement, the decisive mechanism-blocking experiment, carrier-is-not-the-clock). Also recast Kumar 2020 as a lead (not evidence) in 4 existing BB1 rows. All leak checks 0; val guard passes (val-train 0.299, val-val 0.282, val-eval 0.121); 0 rows over 4,096 tokens.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
