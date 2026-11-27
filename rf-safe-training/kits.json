@@ -375,5 +375,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.13",
+  "file": "rfsafe-ai-training-kit-v3.13-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.13-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 12927247,
+  "sha256": "0af3ee26b743fa041aeef8d28c2fde0ecb4054bc9df44101ddd921aad1ba97a1",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 496,
+   "sar_tools_val": 21,
+   "train": 10931,
+   "train_empty_analysis": 10931,
+   "val": 271
+  },
+  "changelog": "v3.13: merged the Nov 27 test-feedback batch (37 rows, 20 edits, 70 SAR route rows incl. exact-ID-not-found), 7 corrected article-quote rows and the reserve eval reference, 41 long-form depth answers (600-1,500 tokens), 3 over-long rows trimmed (0 rows over 4,096 tokens), optional train_empty_analysis.jsonl, and a README with serving settings (Reasoning: low, same developer prompt, >=2,048 max tokens, read the final channel, log finish_reason, stock-base check) and max_seq_length 5120.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
