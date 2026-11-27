@@ -267,5 +267,32 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.9",
+  "file": "rfsafe-ai-training-kit-v3.9-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.9-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 6990925,
+  "sha256": "3ed60d47b0305aba17ba579ee50b85b8930c65ee8f4fd3ec29a628c60eda5f77",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 435,
+   "sar_tools_val": 13,
+   "train": 10781,
+   "val": 263
+  },
+  "changelog": "nnemf.org 'Cell Phones Are Safe' research section: 175 stance-by-stance rows (159 train, 16 held-out eval) from the hub, 8 section pages, 15 flag dossiers and 48 study cards (395 stances: 314 covered, 81 skipped with reasons); 4 questions reworded at merge to stay clear of the blind eval. Chunk 2 part A: articles #11 (The Light Age Starts With One Room) and #12 (Sinclair and Levin), 27 rows (24 train, 3 eval). Three held-out eval rows reworded (were 0.32-0.39 overlap with train). Val guard re-run on the merged store: 164 overlapping val rows moved to train and refilled; val answers overlap train below 0.30 (max 0.299). Blind eval untouched.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
