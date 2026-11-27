@@ -51,5 +51,32 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.2",
+  "file": "rfsafe-ai-training-kit-v3.2-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.2-public.tar.gz",
+  "date": "2026-11-26",
+  "bytes": 7208048,
+  "sha256": "7636c3b5f54ac30c8310f17f00d67487e717d003fa1f0faf5b76d49efdb167e4",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 435,
+   "sar_tools_val": 13,
+   "train": 11138,
+   "val": 284
+  },
+  "changelog": "Curator round 1: connection answers in plain language with verified Key studies PMIDs on every row; quiz citations labelled from PubMed; boilerplate in 62 abstract-reasoning rows replaced; more prove-first rewrites; body-worn test distance stated as typically 5 to 15 mm (1990s belt clips) with FCC guidance allowing up to 25 mm; verified PMIDs on 24 new rows.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
