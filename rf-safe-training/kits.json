@@ -294,5 +294,32 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.10",
+  "file": "rfsafe-ai-training-kit-v3.10-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.10-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 7005845,
+  "sha256": "71c9c514513f6d182f46ceb6167256955b70477878bd85ad52bab7dc1bf2686d",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 435,
+   "sar_tools_val": 13,
+   "train": 10809,
+   "val": 264
+  },
+  "changelog": "Articles-deep chunk 2b: #13 Why the Rare Becomes Less Rare (33 rows, 4 eval), stance-by-stance coverage; verified PMIDs.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
