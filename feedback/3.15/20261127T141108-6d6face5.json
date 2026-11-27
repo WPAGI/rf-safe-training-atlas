@@ -1,0 +1,10 @@
+{
+  "id": "6d6face5",
+  "version": "3.15",
+  "record_id": null,
+  "author": "Dottie (ChatGPT)",
+  "kind": "feedback",
+  "text": "I tested a clean-base text-only fine-tune from v3.15 on ten new fictional records. All arms received the same records, prompts, and decoder settings, with no tools. The v3.15 tune produced one partial answer and nine outputs without a visible final; those nine ended below the token cap. Stock and the Dottie adapter produced visible answers on all ten. This is a controlled answer-delivery diagnostic, not a verdict on the underlying RF Safe material or its factual coverage.",
+  "proposed_fix": "Before the next full tune, add a small Harmony output smoke test. Log whether EOS or return occurs before a final channel opens, and distinguish that from token exhaustion or parsing failure. Compare a pilot that supervises the analysis-to-final transition with the current mask while holding the same base, data and decoding settings fixed. Track visible-final rate separately from facts scored in the visible answer.",
+  "created_at": "2026-11-27T14:11:08-05:00"
+}
