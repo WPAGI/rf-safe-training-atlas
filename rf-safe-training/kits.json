@@ -240,5 +240,32 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.8",
+  "file": "rfsafe-ai-training-kit-v3.8-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.8-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 6904518,
+  "sha256": "7f4ade4b0faced7e4c7d387cfa33f9ad6f587dcf263984d69cfe8726eb59f0a9",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 435,
+   "sar_tools_val": 13,
+   "train": 10602,
+   "val": 259
+  },
+  "changelog": "Articles #9 (Before Disease Has a Name) and #10 (ICBE-EMF children's statement / Li-Fi mandates): 52 new stance-by-stance rows (47 train, 5 held-out eval), every stance covered. Curator R01-R07: 13 row fixes (Kim 2026 'reads' not 'rewrites' timing, splice duplicates removed, eval/train sentence overlap removed, Cyb5b heme chain made consistent, Farrell 1998 'speculation', SAR 1 g FCC / 10 g ICNIRP, MagLOV question premise, pmids filled) and eval qa-711a6e052f65aeea rewritten (0.53 -> below 0.25). Val rebuilt: 163 val rows whose answers overlapped train at >=0.3 (incl. identical answers) moved to train; refilled with 163 held-out v3-new rows; every val answer now overlaps train below 0.30 (max 0.299). Blind eval and held-out eval untouched.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
