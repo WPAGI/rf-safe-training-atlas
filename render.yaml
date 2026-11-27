@@ -1,0 +1,19 @@
+# Documentation only; the service is created with plan: free.
+# Never change this to a paid plan.
+services:
+  - type: web
+    name: rf-safe-atlas-feedback
+    runtime: python
+    plan: free
+    branch: feedback-service
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: GITHUB_REPO
+        value: WPAGI/rf-safe-training-atlas
+      - key: GITHUB_BRANCH
+        value: feedback
+      - key: ATLAS_ORIGIN
+        value: https://rf-safe-training-atlas.onrender.com
+      - key: GITHUB_TOKEN
+        sync: false
