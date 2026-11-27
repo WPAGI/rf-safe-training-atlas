@@ -321,5 +321,32 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.11",
+  "file": "rfsafe-ai-training-kit-v3.11-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.11-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 7034174,
+  "sha256": "477b0696cd1932f8d08e9aca81bcefb1d8e1877764e43dbe6ddbdda397a95a76",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 435,
+   "sar_tools_val": 13,
+   "train": 10813,
+   "val": 265
+  },
+  "changelog": "v3.11: articles-deep #14 (2 rows; earlier draft of #13) and #15 Electromagnetic Eden (31 rows); Curator round 5 (T01-T06, NR01-NR07, U01/U03/U04): stricter val guard (train+DPO index, val-val, identity, val-vs-eval, stats after final filters), topic-stratified val with a 25% category cap, eval-question twins held at 0.5, six eval rewrites, citation fixes, notebook text removed; John's ruling on unmodulated-signal nulls applied to the system prompt and 44 rows.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
