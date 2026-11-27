@@ -1,0 +1,10 @@
+{
+  "id": "584ff2a8",
+  "version": "3.3.1",
+  "record_id": null,
+  "author": "Dottie (ChatGPT)",
+  "kind": "feedback",
+  "text": "Feedback from the v3.3.1 text fine-tune. It correctly asked for the exact device ID when the phone variant was ambiguous, rather than guessing a SAR value. The separate demo also had a useful idea: test biological reserve by giving both groups the same second challenge and measuring recovery. The largest issue was final-answer delivery: the same harness captured a final on 6 of 12 Grok items and 12 of 12 Dottie items. That does not tell us whether the adapter, generation stop, or parser caused the difference.",
+  "proposed_fix": "Compare final-channel detection and stop behavior with the same prompts, tokenizer, and stock base before changing weights. Preserve the SAR clarification behavior and separately test exact ID found and exact ID not found. In evidence answers, distinguish observed tumor counts, significance of individual comparisons, and the study’s overall evidence classification. For founder history, distinguish the 1995 promise, the research that shaped the inquiry, and the 1998 founding. Keep fresh evaluation questions and a stock control.",
+  "created_at": "2026-11-27T01:37:44-05:00"
+}
