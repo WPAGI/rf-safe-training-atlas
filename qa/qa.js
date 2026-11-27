@@ -1,4 +1,5 @@
 import {chrome,getQA,esc,qaUrl,topicPill,copyText,toast,atlas} from '/common.js';
+import {mountFeedback} from '/feedback.js';
 chrome('');const M=document.getElementById('main');
 const id=(new URLSearchParams(location.search).get('id')||'').trim();
 if(!/^qa-[a-f0-9]{16}$/.test(id)){M.innerHTML=`<h1>Q&amp;A not found</h1><p>Links look like <code>/qa/?id=qa-</code> followed by 16 letters and numbers. <a href="/browse/">Search all Q&amp;As</a>.</p>`}
@@ -22,5 +23,7 @@ ${r.pmids.length?`<p>Studies: ${r.pmids.map(p=>`<a class="pill" href="https://pu
 ${r.sources.length?`<p class="mute">Sources: ${r.sources.map(esc).join(' · ')}</p>`:''}
 ${r.fixes.length?`<p class="mute">Audit fixes applied in v3: ${r.fixes.map(esc).join(', ')}</p>`:''}
 ${r.history.length?`<p class="mute">Corrections: ${r.history.map(h=>esc((h.date||'')+' '+(h.note||''))).join('; ')}</p>`:''}
-</div>`;
-document.getElementById('copy').onclick=async()=>toast(await copyText(link)?'Link copied':'Select the link and copy it')}}
+</div>
+<div id="kit-feedback"></div>`;
+document.getElementById('copy').onclick=async()=>toast(await copyText(link)?'Link copied':'Select the link and copy it');
+mountFeedback(document.getElementById('kit-feedback'), {record_id:id, showReviewer:false});}}

@@ -43,3 +43,19 @@ footer{max-width:1400px;margin:30px auto;padding:16px;color:var(--mute);font-siz
 .kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.kpi b{display:block;font-size:24px;color:var(--acc)}.kpi span{font-size:12.5px;color:var(--mute)}
 .list-fallback details{border-bottom:1px solid var(--line);padding:6px 0}.list-fallback summary{cursor:pointer;font-weight:600}
 .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ok);color:#111;padding:8px 14px;border-radius:10px;font-weight:700;display:none;z-index:50}
+
+/* feedback form and public comments */
+label.fld{display:block;margin:12px 0 4px;font-size:13px;color:var(--mute);font-weight:600}
+.fld-input,textarea.fld-input,input[type=text].fld-input,select.fld-input{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;font-size:15px;width:100%;max-width:100%}
+textarea.fld-input{min-height:120px;resize:vertical;line-height:1.5}
+.hp-field{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.fb-form{position:relative}
+.fb-list h2,.fb-form h2{font-size:20px}
+.fb-item{border:1px solid var(--line);border-radius:12px;background:var(--panel2);margin:10px 0;padding:0}
+.fb-item summary{cursor:pointer;padding:12px 14px;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;list-style:none}
+.fb-item summary::-webkit-details-marker{display:none}
+.fb-item .fb-preview{color:var(--mute);flex:1 1 220px;min-width:180px}
+.fb-item[open] .fb-preview{display:none}
+.fb-body{padding:0 14px 14px;white-space:pre-wrap;word-wrap:break-word}
+.fb-item h3{font-size:14px;margin:0 14px 6px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+pre.fb-code{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow:auto;white-space:pre-wrap;word-break:break-word;font:13px/1.45 ui-monospace,Menlo,monospace}
