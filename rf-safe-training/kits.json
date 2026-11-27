@@ -487,5 +487,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.17",
+  "file": "rfsafe-ai-training-kit-v3.17-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.17-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 13077509,
+  "sha256": "c56158c95b9310f1dccb2eb45ea3307babe99ee645f7b34c21c969b098f570c9",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11030,
+   "train_empty_analysis": 11030,
+   "val": 275
+  },
+  "changelog": "v3.17: +16 rows (10 X-article archive deep across 3 articles, source tag x-article; 6 null-evidence pushback: SEER/brain-tumour subtype trends #13-15 with site-only Moskowitz labels + 3 distinct blunt X-reply variants). 0 dropped. All leak checks zero; val guard max 0.299.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
