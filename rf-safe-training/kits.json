@@ -105,5 +105,32 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.3.1",
+  "file": "rfsafe-ai-training-kit-v3.3.1-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.3.1-public.tar.gz",
+  "date": "2026-11-26",
+  "bytes": 6756219,
+  "sha256": "4bb9126e82df17976271c97fbfed3f6bf68b7c4ae4142e109f7186ba8d472c3b",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 435,
+   "sar_tools_val": 13,
+   "train": 10329,
+   "val": 257
+  },
+  "changelog": "EMF Hazards Summit rows removed on John's decision (12 rows); otherwise identical to v3.3",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
