@@ -138,16 +138,16 @@
   "file": "rfsafe-ai-training-kit-v3.4-public.tar.gz",
   "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.4-public.tar.gz",
   "date": "2026-11-26",
-  "bytes": 6799548,
-  "sha256": "e91a11c0a8ae9450c58191a59e7fe44c41a123bc5f126ec2668aeee5c84292e2",
+  "bytes": 6800715,
+  "sha256": "dc72692a726de82570c6cc835ba5522c36998c2d2568f8c112e73b9c8b519ea9",
   "rows": {
    "dpo": 931,
    "sar_tools_train": 435,
    "sar_tools_val": 13,
-   "train": 10408,
+   "train": 10409,
    "val": 259
   },
-  "changelog": "S4-Mito-Spin article batch: 54 Q&As from John Coates's six articles (three pillars in brief; planarian PNAS Nexus quantum-biology study; Cyb5b calcium codes and low-fidelity biology; what-is S4-Mito-Spin; the density-gated contribution; the Precision Tax) plus original cross-study connections. Founder-history batch: 39 Q&As (Angel Leigh Coates, the 1994 Litovitz random-noise and 1997 Farrell chick-embryo neural-tube studies at Catholic University, 1998 founding, John's kidney cancer at 7 in 1977) with 12 approved fixes. Curator fixes N01-N10 on the nnemf.org About Q&As: quotes re-checked against primary sources, FDA/IARC citations restored, the calcium-channel-blocker detail corrected (Jimenez 2019, T-type only), and PMIDs 42442967, 38492496 and 38870580 added.",
+  "changelog": "S4-Mito-Spin article batch: 54 Q&As from John Coates's six articles (three pillars in brief; planarian PNAS Nexus quantum-biology study; Cyb5b calcium codes and low-fidelity biology; what-is S4-Mito-Spin; the density-gated contribution; the Precision Tax) plus original cross-study connections. Founder-history batch: 39 Q&As (Angel Leigh Coates; the 1994 Litovitz random-noise and 1997 Farrell chick-embryo neural-tube studies at Catholic University; 1998 founding; John's kidney cancer at 7 in 1977) with 12 approved fixes, plus Curator founder fixes F01 and F04-F09 (Woelders/Augustianath predicted-null framing, RF SAFE trademark wording, Farrell-1998 re-attribution, Litovitz 10 s / cells' thermal-noise precision, hedge removal, anencephaly and name-source corrections). Curator fixes N01-N10 on the nnemf.org About Q&As: quotes re-checked against primary sources, FDA/IARC citations restored, calcium-channel-blocker detail corrected (Jimenez 2019, T-type only), PMIDs 42442967, 38492496 and 38870580 added.",
   "excluded": [
    "blind_eval/blind_eval.jsonl",
    "blind_eval/blind_eval_questions_only.jsonl",
