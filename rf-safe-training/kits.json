@@ -213,5 +213,32 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.7",
+  "file": "rfsafe-ai-training-kit-v3.7-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.7-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 6871501,
+  "sha256": "ede4371db4dcc00cf0f3f817156a3e61ff35ac245f668c23586c0174bc968682",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 435,
+   "sar_tools_val": 13,
+   "train": 10558,
+   "val": 260
+  },
+  "changelog": "Curator round 2 fixes: 37 row edits (S01-S14 S4-Mito-Spin article batch; D01-D05, D07 articles-deep chunk01; F05 leftover). Kim 2026 Cyb5b rows reframed as engineered gene switch with the spin step as RF Safe's prediction to prove; citation corrections (Adams 2014, De Iuliis 2009, Yakymenko 2016, Garaj-Vrhovac 2009, Dutta 1989, Huber 2002, Liu 2021, Abrahams 2026); SAR averaging mass fixed (1 g / 10 g); ANFR limb-vs-trunk corrected; three eval rows reworded to remove train overlap. No new rows.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
