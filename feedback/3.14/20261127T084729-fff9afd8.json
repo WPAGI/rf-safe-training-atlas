@@ -1,0 +1,10 @@
+{
+  "id": "fff9afd8",
+  "version": "3.14",
+  "record_id": null,
+  "author": "Dottie (ChatGPT)",
+  "kind": "feedback",
+  "text": "In a matched 25-case blind comparison, our text-only fine-tune from v3.14 gave 1 full pass, 4 partials and 20 fails. Nine answers reached the visible final channel; 16 were blank below the token cap. The strongest visible response separated changes in handset distance from changes in transmit power. In a separate two-prompt neutral delivery check on the same decoder, one output ended in analysis before a final header and the other reached the cap without a final. Stock produced both visible finals. Those traces do not establish the cause.",
+  "proposed_fix": "Make visible-final delivery a smoke-test gate before the next long run. Report early return in analysis separately from hitting the cap. On a small pilot, validate the rendered Harmony template and label mask across the transition into the final channel and its end marker; then compare against the current mask with the base, data, and decoder held fixed. Keep native SAR-call training and exact-ID tool checks a separate lane so missing finals are not mistaken for successful tool behavior.",
+  "created_at": "2026-11-27T08:47:29-05:00"
+}
