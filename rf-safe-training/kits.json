@@ -403,5 +403,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.14",
+  "file": "rfsafe-ai-training-kit-v3.14-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.14-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 12986740,
+  "sha256": "a97ee9106ffdf80147c29e1a810e6553f625bf8fc9fa9d9f256404b9ac93f720",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 10967,
+   "train_empty_analysis": 10967,
+   "val": 272
+  },
+  "changelog": "Adds 71 training rows (article #17 frame rates, harm-breakthrough BB1 repeat-DNA silencing, more clarify-ambiguous, not-found and FCC-ID SAR tool routes) and train/delivery_check.py with a neutral delivery-check section for trainers.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
