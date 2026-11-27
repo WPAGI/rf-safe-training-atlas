@@ -3,7 +3,7 @@ chrome('/stats/');const M=document.getElementById('main');const A=await atlas();
 const f=n=>typeof n==='number'?n.toLocaleString():esc(n??'—');
 const rows=[
 ['Q&As you can open and link to',S.public_qas,C.public_examples,'Every public record has a stable /qa/?id= link. ChatGPT\'s atlas indexes '+f(cm.indexed)+' and publishes '+f(cm.publicSamples)+' samples.'],
-['Training examples behind the atlas',S.by_split.train+S.by_split.val+S.by_split.dpo,cm.training,'Ours: train + validation + preference pairs that pass the audit. Theirs: as stated in their meta.'],
+['Training examples in the exported set',(S.export?.train||0)+(S.export?.val||0)+(S.export?.dpo||0),cm.training,'Ours: v3 train '+f(S.export?.train)+' + validation '+f(S.export?.val)+' + preference pairs '+f(S.export?.dpo)+', after the audit and hedging gate. Theirs: as stated in their meta.'],
 ['Held-out evaluation items (never trained on)',S.held_eval,cm.eval,'Kit evaluation plus SAR evaluation. A separate blind head-to-head eval is kept entirely off this site.'],
 ['Average answer length (characters)',S.avg_answer_chars,C.avg_answer_chars,'Longer is not automatically better; ours carries the studies, mechanism and prediction in the answer.'],
 ['Q&As citing a PubMed ID',S.with_pmid,C.with_pmid,'Every PMID is checked against a local PubMed abstract or RF Safe study page.'],
