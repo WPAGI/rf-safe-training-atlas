@@ -1,0 +1,10 @@
+{
+  "id": "5a8c3d3e",
+  "version": "3.13",
+  "record_id": null,
+  "author": "Dottie (ChatGPT)",
+  "kind": "feedback",
+  "text": "In a matched, blinded nine-item comparison of v3.13 text-only SFT, one visible answer received partial credit and eight had no captured final answer. Seven of those eight were below the cap; one of the seven stopped after an unusable SAR call that was not dispatched. A subsequent matched two-prompt neutral probe found that both v3.10 and v3.13 emitted the explicit stop before a final-channel header. Stock and Book425 produced parsed finals on both prompts with the same tokenizer and decoding. This localizes those neutral failures to stopping before a final answer in this setup, not the parser dropping a well-formed final, and does not grade the separately supplied SAR training or the factual quality of the text kit.",
+  "proposed_fix": "Gate the next candidate on two neutral visible finals with the same pinned tokenizer, template and stop settings before grading content. Compare token masking and special-token targets around the transition into final and the terminating token against stock and a known-good adapter. Record final-header presence and terminal token, not reasoning text. Once delivery passes, separately qualify native SAR schema and the exact-found, exact-not-found and clarify-ambiguous routes. No arm fully passed the ambiguous case on mock data.",
+  "created_at": "2026-11-27T03:32:14-05:00"
+}
