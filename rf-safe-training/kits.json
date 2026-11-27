@@ -159,5 +159,32 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.5",
+  "file": "rfsafe-ai-training-kit-v3.5-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.5-public.tar.gz",
+  "date": "2026-11-26",
+  "bytes": 6836574,
+  "sha256": "b6d954936c0e9328903fff9de18d415e99c17b1aa62918ad892652bd31609420",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 435,
+   "sar_tools_val": 13,
+   "train": 10485,
+   "val": 260
+  },
+  "changelog": "Articles-deep chunk 1: 86 stance-by-stance Q&As (77 train/val, 9 held-out eval) from John Coates's four newest deep-dived rfsafe.com articles: The FCC Hid Its Own Data. Europe Didn't. (Oct 18); The Public Is Speaking Up (Oct 6); Geometry and Cellular Inference (Sep 20); The Aqueducts of Information (Sep 15). Every stance covered; PMIDs checked. Fixes: 2019 FCC 2 mm tests were body-position (localized SAR up to 5.2 W/kg); retested phones complied at manufacturer-chosen 5-15 mm.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
