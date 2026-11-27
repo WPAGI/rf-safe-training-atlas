@@ -459,5 +459,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.16",
+  "file": "rfsafe-ai-training-kit-v3.16-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.16-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 13058916,
+  "sha256": "ed696ddf91f93f28d489de7afbd78392a5b3dcc72dcd2165538071ffe18629a4",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11014,
+   "train_empty_analysis": 11014,
+   "val": 275
+  },
+  "changelog": "X Article archive batch: 19 deep Q&As from John's X articles (The Tumor They Keep Finding, Metabolism Is a Timing System, The Mitochondrial Life Cycle Is Bioelectric, From Quantum-Mechanical Magnetic Chemistry to Biological Time) plus 21 null-evidence pushback rebuttals (12 sourced drafts + 9 tailored X-style paraphrase variants). Kumar/NTP/Ramazzini/Lerchl corrections applied; all leak checks zero, val guard 0.299.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
