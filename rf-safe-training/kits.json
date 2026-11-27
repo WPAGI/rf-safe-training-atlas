@@ -348,5 +348,32 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.12",
+  "file": "rfsafe-ai-training-kit-v3.12-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.12-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 7076286,
+  "sha256": "db9663f9861801554870f05be2f8ea6b984546247e734efeebe4e3c8aec33cc0",
+  "rows": {
+   "dpo": 931,
+   "sar_tools_train": 435,
+   "sar_tools_val": 13,
+   "train": 10851,
+   "val": 265
+  },
+  "changelog": "Cleanup: internal cross-study link codes replaced with plain-words link titles in 435 rows; 1978/1994/2001 GAO reports named as the General Accounting Office in 14 rows. New: article #16 Mitochondria Are Bioelectric Decisions in Motion, 32 rows (3 eval), unique stances only versus #15.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
