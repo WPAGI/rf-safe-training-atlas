@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RF Safe Training Atlas: 3D map of RF Safe AI's training data</title>
+<meta name="description" content="An explorable 3D atlas of every public Q&A in RF Safe AI's v3 training set: topics, concepts, PubMed-checked studies and harm-breakthrough connections, with stable links to each Q&A.">
+<link rel="stylesheet" href="/app.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.min.js"}}</script>
+</head><body>
+<main>
+<h1>RF Safe Training Atlas</h1>
+<p class="mute" id="lede">Every public Q&amp;A in RF Safe AI's v3 training set, mapped by its tags: topics, concepts, the studies it cites (by PMID) and the cross-study harm-breakthrough connections (BA1, V1, W1, X1 and the rest). Drag to orbit, scroll or pinch to zoom, click any point for details.</p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="layout" style="margin-top:12px">
+ <div>
+  <div class="mapwrap" id="mapwrap">
+   <div id="map" role="img" aria-label="3D map of topics, concepts, studies and connections. A text list of the same map follows below."></div>
+   <div class="legend" id="legend" aria-label="Legend and filters"></div>
+   <div class="maptools">
+     <button class="btn primary" id="hlConn" aria-pressed="false">Highlight connections</button>
+     <button class="btn" id="hlRes" aria-pressed="false">Reserve &amp; load hub</button>
+     <button class="btn" id="reset">Reset view</button>
+   </div>
+   <div class="tip" id="tip"></div>
+   <div class="hint">Drag: orbit · Scroll/pinch: zoom · Right-drag: pan</div>
+  </div>
+  <div class="row" style="margin-top:10px"><label class="sr-only" for="find">Find a node</label><input type="search" id="find" placeholder="Find a topic, concept, study or connection code (e.g. W1, reserve, NTP)…" list="findlist"><datalist id="findlist"></datalist></div>
+ </div>
+ <aside class="card" id="details" aria-live="polite"><h2 style="margin-top:0">Details</h2><p class="mute">Pick a topic to start. The <b>Biological reserve and load</b> hub links every connection that bears on reserve.</p><div id="topicpicks"></div></aside>
+</div>
+<section class="card list-fallback" id="list" aria-labelledby="listh"><h2 id="listh">The same map as a list</h2><p class="mute">Accessible fallback: every topic with its concepts and connections. Each link opens the Q&amp;As tagged with it.</p><div id="listbody">Loading…</div></section>
+</main>
+<script type="module" src="/map.js"></script>
+</body></html>
