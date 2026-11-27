@@ -3,10 +3,17 @@ import {esc, copyText, toast} from '/common.js';
 
 export const FEEDBACK_API = 'https://rf-safe-atlas-feedback.onrender.com';
 
+function verTuple(v){
+  return String(v||'').split('.').map(n=>parseInt(n,10)||0);
+}
+function cmpVerDesc(a,b){
+  const A=verTuple(a), B=verTuple(b), n=Math.max(A.length,B.length);
+  for(let i=0;i<n;i++){const d=(B[i]||0)-(A[i]||0); if(d) return d;}
+  return 0;
+}
 function latestVersion(kits){
   if(!kits||!kits.length) return '';
-  const sorted=[...kits].sort((a,b)=>((b.date||'')+(b.version||'')).localeCompare((a.date||'')+(a.version||'')));
-  return sorted[0].version;
+  return [...kits].sort((a,b)=>cmpVerDesc(a.version,b.version))[0].version;
 }
 
 function preview(text, n=140){
@@ -36,7 +43,8 @@ function commentItem(c){
 }
 
 function formHtml({version, record_id, versions, showVersionSelect}){
-  const verOpts=(versions||[]).map(v=>`<option value="${esc(v)}"${v===version?' selected':''}>v${esc(v)}</option>`).join('');
+  const latest=latestVersion((versions||[]).map(v=>({version:v})));
+  const verOpts=[...(versions||[])].sort(cmpVerDesc).map(v=>`<option value="${esc(v)}"${v===version?' selected':''}>v${esc(v)}${v===latest?' (Latest)':''}</option>`).join('');
   const verField=showVersionSelect
     ? `<label class="fld" for="fb-version">Kit version</label><select id="fb-version" name="version" class="fld-input">${verOpts||`<option value="${esc(version||'')}">v${esc(version||'')}</option>`}</select>`
     : `<input type="hidden" name="version" value="${esc(version||'')}">`;
