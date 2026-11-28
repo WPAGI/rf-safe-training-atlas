@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas lookup API · RF Safe Training Atlas</title><link rel="stylesheet" href="/app.css"></head><body><main id="main">
+<h1>Atlas lookup API</h1>
+<p>One read-only lookup over the public RF Safe Training Atlas, for people and agents. No key, no sign-in. It searches the concept map and the text together (concept tags and aliases, keyword BM25, meaning via a local latent semantic space), puts exact record IDs, PMIDs and study titles first, and follows the strongest card links. The held-out and blind evaluation sets are never in it.</p>
+<div class="card"><h2 style="margin-top:0">Endpoint</h2>
+<p><code>GET https://rf-safe-atlas-feedback.onrender.com/api/search?q=&lt;question&gt;&amp;k=8</code><br><code>POST https://rf-safe-atlas-feedback.onrender.com/api/search</code> with <code>{"q":"…","k":8}</code></p>
+<p class="mute">The service runs on Render's free tier and sleeps after a quiet spell. The first call can return <code>503</code> with <code>retry_after</code> while it wakes (about a minute); retry.</p>
+<pre class="msg" style="font-size:13px">curl -s 'https://rf-safe-atlas-feedback.onrender.com/api/search?q=is+5G+safe&amp;k=5&amp;log=0'</pre></div>
+<div class="card"><h2 style="margin-top:0">Response</h2><ul>
+<li><code>passages[]</code>: ranked Q&amp;As with <code>id</code>, <code>url</code> (the stable Copy-link URL, <code>/qa/?id=qa-…</code>), <code>question</code>, <code>snippet</code>, <code>topic</code>, <code>concepts</code>, <code>connection_codes</code>, <code>pmids</code>, <code>source_labels</code>, <code>score</code>, <code>matched_by</code>.</li>
+<li><code>cards[]</code>: topic, concept, connection and study cards with <code>url</code>, <code>summary</code>, <code>covers</code>, <code>why</code> and <code>links</code>. Links are kept apart: <code>builds_on</code> and <code>built_on_by</code> versus <code>shared_study</code>, plus <code>concepts</code>.</li>
+<li><code>matched_concepts</code>: the concept tags the question mapped to (<code>tag</code>, <code>alias</code> or <code>similar</code>).</li>
+<li><code>coverage</code>: <code>status</code> (<code>full</code>, <code>partial</code>, <code>weak</code>, <code>none</code>), <code>answered</code>, <code>unanswered</code> (each part with a reason) and a one-line <code>note</code>.</li>
+<li><code>miss_topic</code>: the sanitized topic (concept tags only) used on the <a href="/misses/">miss report</a>.</li></ul>
+<p>Other endpoints: <code>POST /api/miss</code> <code>{"topic":"&lt;miss_topic.key&gt;"}</code>, <code>GET /api/misses</code>, <code>GET /api/health</code>, <code>GET /api/help</code>.</p></div>
+<div class="card"><h2 style="margin-top:0">Privacy</h2><p>Weak, partial and zero-result searches add one count to a sanitized topic on the public <a href="/misses/">miss report</a>. Only concept tags are kept, never the question text, IP addresses or personal details. Request logs drop query strings. Add <code>log=0</code> to skip the report (for tests).</p></div>
+</main><script type="module">import {chrome} from '/common.js';chrome('/api/');</script></body></html>
