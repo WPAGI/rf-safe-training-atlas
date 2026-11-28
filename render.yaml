@@ -5,6 +5,7 @@ services:
     name: rf-safe-atlas-feedback
     runtime: python
     plan: free
+    # numpy is the only dependency (search). Still free; no disk.
     branch: feedback-service
     buildCommand: pip install -r requirements.txt
     startCommand: python app.py

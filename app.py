@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Public feedback intake for the RF Safe Training Atlas.
+"""Public feedback intake, read-only Atlas lookup (/api/search) and public miss report (/api/misses)
+for the RF Safe Training Atlas.
 
 Free-tier Render web service. Comments are stored as JSON files on the
 `feedback` branch of WPAGI/rf-safe-training-atlas (not on main, so they
@@ -24,6 +25,8 @@ import urllib.request
 from collections import defaultdict, deque
 from datetime import datetime, timezone, timedelta
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+import search_api
 
 REPO = os.environ.get('GITHUB_REPO', 'WPAGI/rf-safe-training-atlas')
 BRANCH = os.environ.get('GITHUB_BRANCH', 'feedback')
@@ -398,8 +401,11 @@ class Handler(BaseHTTPRequestHandler):
     sys_version = ''
 
     def log_message(self, fmt, *args):
-        # Default log line includes the request line only (no body, no headers).
-        log('%s - %s' % (self.address_string(), fmt % args))
+        # Request line only, with the query string removed (search questions are never logged),
+        # and no client address on /api/ paths.
+        line = re.sub(r'\?[^ "]*', '', fmt % args)
+        who = '-' if (self.path or '').startswith('/api') else self.address_string()
+        log('%s - %s' % (who, line))
 
     def address_string(self):
         return client_ip(self.headers)
@@ -416,7 +422,10 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('Content-Length', str(len(raw)))
         self.send_header('X-Content-Type-Options', 'nosniff')
         origin = self.headers.get('Origin')
-        for k, v in cors_headers(origin).items():
+        hdrs = cors_headers(origin)
+        if (self.path or '').startswith('/api/'):
+            hdrs['Access-Control-Allow-Origin'] = '*'
+        for k, v in hdrs.items():
             self.send_header(k, v)
         if cache:
             self.send_header('Cache-Control', cache)
@@ -444,6 +453,9 @@ class Handler(BaseHTTPRequestHandler):
         qs = urllib.parse.parse_qs(parsed.query)
         if path in ('/', '/health'):
             self._send(200, {'ok': True, 'service': 'rf-safe-atlas-feedback'}, cache='no-store')
+            return
+        if path.startswith('/api'):
+            self._api_get(path, qs)
             return
         if path == '/feedback/help':
             self._send(200, HELP, content_type='text/plain; charset=utf-8', cache='public, max-age=300')
@@ -479,9 +491,103 @@ class Handler(BaseHTTPRequestHandler):
             return
         self._err(404, 'Not found. See GET /feedback/help.')
 
+    def _api_get(self, path, qs):
+        if path in ('/api', '/api/help', '/api/search/help'):
+            self._send(200, search_api.SEARCH_HELP, content_type='text/plain; charset=utf-8', cache='public, max-age=300')
+            return
+        if path == '/api/health':
+            idx = SEARCH.index
+            self._send(200, {'ok': True, 'search_ready': idx is not None, 'loading': SEARCH.loading, 'build': SEARCH.build,
+                             'passages': idx.N if idx else 0, 'semantic': bool(idx is not None and idx.lsa is not None),
+                             'misses_loaded': MISSES.loaded, 'misses_storage': bool(_token())})
+            return
+        if path == '/api/misses':
+            rows = MISSES.snapshot()
+            self._send(200, {'ok': True, 'updated_at': MISSES.updated_at, 'topics': rows,
+                             'totals': {k: sum(r['counts'][k] for r in rows) for k in search_api.MISS_KINDS},
+                             'privacy': 'Sanitized topics only (concept tags). No question text, IP addresses or personal details are stored.'},
+                       cache='public, max-age=15')
+            return
+        if path == '/api/search':
+            q = (qs.get('q') or [''])[0].strip()
+            if not q:
+                self._err(400, 'q is required, for example /api/search?q=is+5G+safe. See /api/help.')
+                return
+            if len(q) > 500:
+                q = q[:500]
+            try:
+                k = max(1, min(int((qs.get('k') or ['8'])[0]), 25))
+            except ValueError:
+                self._err(400, 'k must be an integer from 1 to 25.')
+                return
+            dolog = (qs.get('log') or ['1'])[0] not in ('0', 'false', 'no')
+            SEARCH.maybe_reload()
+            idx = SEARCH.index
+            if idx is None:
+                if not SEARCH.loading:
+                    SEARCH.start()
+                self._send(503, {'ok': False, 'error': 'The search index is loading (free-tier wake-up). Retry in about 20 seconds.', 'retry_after': 20},
+                           extra={'Retry-After': '20'})
+                return
+            try:
+                res = idx.search(q, k=k)
+            except Exception as e:
+                log('search failed: %s' % type(e).__name__)
+                self._err(500, 'Search failed.')
+                return
+            status = res['coverage']['status']
+            res['miss_recorded'] = False
+            if dolog and status in ('none', 'weak', 'partial') and MISSES.rate_ok(client_ip(self.headers)):
+                MISSES.record(res['miss_topic'], status)
+                res['miss_recorded'] = True
+            res.update({'ok': True, 'atlas': ATLAS_ORIGIN, 'atlas_build': SEARCH.build, 'help': '/api/help'})
+            self._send(200, res, cache='no-store')
+            return
+        self._err(404, 'Not found. See GET /api/help.')
+
+    def _api_post(self, path):
+        try:
+            length = int(self.headers.get('Content-Length') or 0)
+        except ValueError:
+            self._err(400, 'Missing or invalid Content-Length.')
+            return
+        if length > 2048:
+            self._err(413, 'Body too large.')
+            return
+        raw = self.rfile.read(length) if length else b''
+        try:
+            payload = json.loads(raw.decode('utf-8')) if raw else {}
+        except Exception:
+            self._err(400, 'Body must be JSON.')
+            return
+        if path == '/api/search' and isinstance(payload, dict):
+            # POST keeps the question out of URLs and request logs; same response as GET.
+            qs = {'q': [str(payload.get('q') or '')], 'k': [str(payload.get('k') or '8')], 'log': [str(payload.get('log', '1'))]}
+            self._api_get('/api/search', qs)
+            return
+        if path != '/api/miss' or not isinstance(payload, dict):
+            self._err(404, 'Not found. POST /api/miss or see GET /api/help.')
+            return
+        idx = SEARCH.index
+        if idx is None:
+            self._err(503, 'The search index is loading. Retry in about 20 seconds.')
+            return
+        topic = search_api.topic_from_key(idx, str(payload.get('topic') or ''))
+        if topic is None:
+            self._err(400, 'topic must be a miss_topic.key returned by /api/search.')
+            return
+        if not MISSES.rate_ok(client_ip(self.headers)):
+            self._err(429, 'Too many reports from this address. Please wait a few minutes.')
+            return
+        MISSES.record(topic, 'flagged')
+        self._send(201, {'ok': True, 'topic': topic['label']})
+
     def do_POST(self):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path.rstrip('/') or '/'
+        if path.startswith('/api/'):
+            self._api_post(path)
+            return
         if path != '/feedback':
             self._err(404, 'Not found. POST /feedback or see GET /feedback/help.')
             return
@@ -554,8 +660,15 @@ class Handler(BaseHTTPRequestHandler):
         })
 
 
+SEARCH = search_api.SearchState(ATLAS_ORIGIN, log)
+MISSES = search_api.MissStore(_gh_request, REPO, BRANCH, _token, log)
+
+
 def main():
     port = int(os.environ.get('PORT', '10000'))
+    SEARCH.start()
+    MISSES.start()
+    search_api.install_sigterm(MISSES, log)
     server = ThreadingHTTPServer(('0.0.0.0', port), Handler)
     log('listening on 0.0.0.0:%s' % port)
     server.serve_forever()
