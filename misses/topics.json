@@ -1,0 +1,16 @@
+{
+ "note": "Public miss report for the RF Safe Training Atlas search. Sanitized topics only: concept tags, counts and the day first/last seen. No question text, IP addresses or personal details are stored.",
+ "schema": 1,
+ "topics": {
+  "unmapped": {
+   "concepts": [],
+   "counts": {
+    "none": 1
+   },
+   "first_seen": "2026-11-28",
+   "label": "Unmapped question (no Atlas concept matched)",
+   "last_seen": "2026-11-28"
+  }
+ },
+ "updated_at": "2026-11-28T14:53:06-05:00"
+}
