@@ -255,7 +255,7 @@
    "train": 10602,
    "val": 259
   },
-  "changelog": "Articles #9 (Before Disease Has a Name) and #10 (ICBE-EMF children's statement / Li-Fi mandates): 52 new stance-by-stance rows (47 train, 5 held-out eval), every stance covered. Curator R01-R07: 13 row fixes (Kim 2026 'reads' not 'rewrites' timing, splice duplicates removed, eval/train sentence overlap removed, Cyb5b heme chain made consistent, Farrell 1998 'speculation', SAR 1 g FCC / 10 g ICNIRP, MagLOV question premise, pmids filled) and eval qa-711a6e052f65aeea rewritten (0.53 -> below 0.25). Val rebuilt: 163 val rows whose answers overlapped train at >=0.3 (incl. identical answers) moved to train; refilled with 163 held-out v3-new rows; every val answer now overlaps train below 0.30 (max 0.299). Blind eval and held-out eval untouched.",
+  "changelog": "Articles #9 (Before Disease Has a Name) and #10 (ICBE-EMF children's statement / Li-Fi mandates): 52 new stance-by-stance rows (47 train, 5 held-out eval), every stance covered. Curator R01-R07: 13 row fixes (Kim 2026 'reads' not 'rewrites' timing, splice duplicates removed, eval/train sentence overlap removed, Cyb5b heme chain made consistent, Farrell 1998 'speculation', SAR 1 g FCC / 10 g ICNIRP, MagLOV question premise, pmids filled) and one held-out row rewritten (0.53 -> below 0.25). Val rebuilt: 163 val rows whose answers overlapped train at >=0.3 (incl. identical answers) moved to train; refilled with 163 held-out v3-new rows; every val answer now overlaps train below 0.30 (max 0.299). Blind eval and held-out eval untouched.",
   "excluded": [
    "blind_eval/blind_eval.jsonl",
    "blind_eval/blind_eval_questions_only.jsonl",
@@ -756,6 +756,34 @@
    "val": 280
   },
   "changelog": "v3.26: 11 deep Q&As from 4 X Articles (Wireless Radiation, Biological Aging, Longevity, and Low-Fidelity Biology; Bulk ROS Readouts Are Blind to Calcium Timing Fidelity; Low-Fidelity Bioelectric Timing in Early Human Development; The Fifth Pillar: Chronodisruption and the Quantum Radical-Pair Mechanism); no edits.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
+ },
+ {
+  "version": "3.27",
+  "file": "rfsafe-ai-training-kit-v3.27-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.27-public.tar.gz",
+  "date": "2026-11-28",
+  "bytes": 13261449,
+  "sha256": "f6c41724d358c4238f36d109a2f58bf6376c64044c70c95e87bd3f664451a72e",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11114,
+   "train_empty_analysis": 11114,
+   "val": 280
+  },
+  "changelog": "Search-fix batch from the head-to-head: 7 reader-facing cards (WHO/IARC, What is SAR?, INTERPHONE + Danish cohort + COSMOS, pregnancy position, why some people respond, children with Fernandez 2018 + EHT v. FCC, NTP + Ramazzini); NTP phone row now leads with the non-linear dose response and TR-595 counts and wording; airplane-mode row merged with the Wi-Fi/Bluetooth check; ADHD quiz row rewritten; duplicate S4-Mito-Spin card merged; concept tags fixed (therapeutic, WHO, orders; new UK Biobank concept).",
   "excluded": [
    "blind_eval/blind_eval.jsonl",
    "blind_eval/blind_eval_questions_only.jsonl",
