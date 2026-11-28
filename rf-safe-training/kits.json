@@ -711,5 +711,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.25",
+  "file": "rfsafe-ai-training-kit-v3.25-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.25-public.tar.gz",
+  "date": "2026-11-28",
+  "bytes": 13228330,
+  "sha256": "ce1e2e9889f9c6223284f4df892152ca7d6c35134829b2de5b1fcd8824adf6d5",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11097,
+   "train_empty_analysis": 11097,
+   "val": 279
+  },
+  "changelog": "v3.25: 9 deep Q&As from 4 X Articles (Why EMFs May Not Map Cleanly to One Disease; Wireless Radiation + SARS-CoV-2 Spike = Reprogrammed Immune Cell Death; The Smartphone Fertility Collapse Has Two Suspects; nnEMF and Calcium Dysregulation); 2 edits (internal codes removed from one connection row, one verbatim quote fixed).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
