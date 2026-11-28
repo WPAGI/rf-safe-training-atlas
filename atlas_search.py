@@ -397,7 +397,13 @@ class AtlasIndex:
             s += 0.02 * (float(tcov[d]) / ncontent if tcov is not None else 0.0)
             pq = set(tokens(p.get('q', '')))
             if pq and qset:
-                s += 0.015 * len(pq & qset) / len(pq | qset)
+                jac = len(pq & qset) / len(pq | qset)
+                s += 0.015 * jac
+                if jac >= 0.6:
+                    s += 0.02            # the record's own question is (nearly) the reader's question
+                if jac >= 0.9:
+                    s += 0.03            # the reader asked exactly this record's question
+            s += float(p.get('b', 0.0))  # editorial boost/demotion carried in the index (build_search: search_boost, authoring prompts)
             is_lookup = p.get('cat', '').startswith(LOOKUP_CATS)
             if define_q and not is_lookup and DEFINE.search(p.get('q', '')) and len(p.get('q', '')) < 120:
                 s += 0.012
