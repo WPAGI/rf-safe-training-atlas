@@ -571,5 +571,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.20",
+  "file": "rfsafe-ai-training-kit-v3.20-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.20-public.tar.gz",
+  "date": "2026-11-27",
+  "bytes": 13139876,
+  "sha256": "21406b1e06fc167ba1723a40a420bde014130c39b29776b60a827b2fd18fbc84",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11062,
+   "train_empty_analysis": 11062,
+   "val": 275
+  },
+  "changelog": "v3.20: 9 deep Q&As from 4 X Articles (Microtubules + 2026-11-28 cytoskeleton harm-breakthrough run; 26 GHz EDA null and the five gates; When the Perfect Engine Still Fails; Low-Fidelity Biology: How Cells Adapt); no edits.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
