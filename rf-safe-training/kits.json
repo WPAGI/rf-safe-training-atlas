@@ -627,5 +627,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.22",
+  "file": "rfsafe-ai-training-kit-v3.22-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.22-public.tar.gz",
+  "date": "2026-11-28",
+  "bytes": 13188160,
+  "sha256": "2c8011968021235626a3c4e6f5da29f24b2aecf9733ce592f6efbd4c2e14403f",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11082,
+   "train_empty_analysis": 11082,
+   "val": 275
+  },
+  "changelog": "v3.22: 10 deep Q&As from 4 X Articles (Who Reviews the Rule-Makers? The ICNIRP Network; The WHO's Wireless-Radiation Review Has a Ruler Problem; Pulsed Microwave and ELF-Modulated Fields Do Not Have to Cook Tissue to Matter; IR Light in Fiber Is Not the Hazard). No edits.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
