@@ -739,5 +739,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.26",
+  "file": "rfsafe-ai-training-kit-v3.26-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.26-public.tar.gz",
+  "date": "2026-11-28",
+  "bytes": 13255666,
+  "sha256": "1fddcfe12e3d3e0bff04d9fa1f9d632ef315e961b9b825341f2a7ac0dd2c6de6",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11107,
+   "train_empty_analysis": 11107,
+   "val": 280
+  },
+  "changelog": "v3.26: 11 deep Q&As from 4 X Articles (Wireless Radiation, Biological Aging, Longevity, and Low-Fidelity Biology; Bulk ROS Readouts Are Blind to Calcium Timing Fidelity; Low-Fidelity Bioelectric Timing in Early Human Development; The Fifth Pillar: Chronodisruption and the Quantum Radical-Pair Mechanism); no edits.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
