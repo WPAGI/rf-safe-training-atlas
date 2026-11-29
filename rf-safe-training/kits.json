@@ -935,5 +935,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.33",
+  "file": "rfsafe-ai-training-kit-v3.33-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.33-public.tar.gz",
+  "date": "2026-11-29",
+  "bytes": 13403991,
+  "sha256": "75b80f080a4eca1fec30ddf9762f3d979cd1fa58f2aabd3ebafd47dd0e34207f",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11166,
+   "train_empty_analysis": 11166,
+   "val": 281
+  },
+  "changelog": "v3.33: 11 deep Q&As from 3 X Articles (the four-milligauss warning, power-line fields and the brain, the Japan-Korea one-coordinate null; humans are not dosimeters and the CACNA1C receiver; calcium timing, not calcium quantity); every row a testable prediction",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
