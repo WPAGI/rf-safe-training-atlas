@@ -11,13 +11,13 @@ M.innerHTML=`<h1>Search &amp; filter</h1><p class="mute">${I.length.toLocaleStri
 <select id="concept" aria-label="Concept"><option value="">All concepts</option>${concepts.map(c=>`<option value="${c.id.slice(2)}">${esc(c.label)} (${c.n})</option>`).join('')}</select>
 <select id="code" aria-label="Connection code"><option value="">All connections</option>${codes.map(c=>`<option value="${c.code}">${esc(c.label.slice(0,70))}</option>`).join('')}</select>
 <select id="batch" aria-label="Batch"><option value="">All batches</option>${batches.map(b=>`<option>${esc(b)}</option>`).join('')}</select>
-<select id="kind" aria-label="Kind"><option value="">All kinds</option><option value="pmid">Cites a PMID</option><option value="tool">SAR tool call</option><option value="dpo">Preference pair</option></select>
+<select id="kind" aria-label="Kind"><option value="">All kinds</option><option value="pmid">Cites a PMID</option><option value="tool">SAR tool call</option><option value="dpo">Preference pair</option><option value="howto">How to</option></select>
 </div><p class="mute" id="count"></p></div><div class="card" id="res" style="padding:0"></div><p><button class="btn" id="more">Show more</button></p>`;
 for(const k of ['topic','concept','code','batch','kind'])document.getElementById(k).value=st[k];
 let lim=100;
 async function run(){const q=st.q.toLowerCase().split(/\s+/).filter(Boolean);
  if(st.pmid&&!pmidSet){const n=A.nodes.find(n=>n.id==='s:'+st.pmid);pmidSet=new Set(n?.ex||[])}
- const R=I.filter(x=>(!st.topic||x[2]===st.topic)&&(!st.concept||x[3].includes(st.concept))&&(!st.code||x[4].includes(st.code))&&(!st.batch||x[5]===st.batch)&&(!st.kind||(st.kind==='pmid'?x[8]>0:st.kind==='tool'?x[10]:x[9]==='dpo'))&&(!st.pmid||pmidSet.has(x[0]))&&q.every(w=>x[1].toLowerCase().includes(w)||x[4].some(c=>c.toLowerCase()===w)));
+ const R=I.filter(x=>(!st.topic||x[2]===st.topic)&&(!st.concept||x[3].includes(st.concept))&&(!st.code||x[4].includes(st.code))&&(!st.batch||x[5]===st.batch)&&(!st.kind||(st.kind==='pmid'?x[8]>0:st.kind==='tool'?x[10]:st.kind==='howto'?x[2]==='how-to':x[9]==='dpo'))&&(!st.pmid||pmidSet.has(x[0]))&&q.every(w=>x[1].toLowerCase().includes(w)||x[4].some(c=>c.toLowerCase()===w)));
  document.getElementById('count').textContent=`${R.length.toLocaleString()} match${R.length===1?'':'es'}${st.pmid?' citing PMID '+st.pmid:''}`;
  document.getElementById('res').innerHTML=R.slice(0,lim).map(qaItem).join('')||'<p style="padding:12px">No matches.</p>';document.getElementById('more').style.display=R.length>lim?'':'none';
  const u=new URLSearchParams(Object.entries(st).filter(([k,v])=>v));history.replaceState(null,'','?'+u)}
