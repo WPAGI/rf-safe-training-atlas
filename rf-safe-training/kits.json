@@ -1047,5 +1047,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.37",
+  "file": "rfsafe-ai-training-kit-v3.37-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.37-public.tar.gz",
+  "date": "2026-11-29",
+  "bytes": 13487286,
+  "sha256": "6de5bdc4778312886186e52cb542f58991b49011fd88a34d56f96510c533bfca",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11200,
+   "train_empty_analysis": 11200,
+   "val": 282
+  },
+  "changelog": "12 deep Q&As from 4 X Articles: weak-field sign reversal (Bajtos 2025), Ion Forced Oscillation and modulation, human skin proteomics, bat and pigeon magnetoreception; each ends in a prediction to prove",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
