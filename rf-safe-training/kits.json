@@ -991,5 +991,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.35",
+  "file": "rfsafe-ai-training-kit-v3.35-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.35-public.tar.gz",
+  "date": "2026-11-29",
+  "bytes": 13436664,
+  "sha256": "09febfc52f1cba6bc2d0c62edec994529c2f7283d50ccaae77fb84a61a097eca",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11180,
+   "train_empty_analysis": 11180,
+   "val": 281
+  },
+  "changelog": "v3.35: no new rows; 295 edited rows (same IDs, history in records/edits.jsonl) from Curator review-013 (Z01-Z09) and review-014 (accepted AA items), plus a wider instruction lint.\n- 5G/Bluetooth cards (v3.29) rewritten as answers: no \"Related cards\" lists, no internal row IDs or card references; studies named with PMIDs; the 5G answers now say Sousouri 2025 (PMID 40541756) is the controlled 5G study that genotyped its volunteers, not the only one.\n- The pasted regulator paragraph in 16 v3.30-v3.34 rows rewritten for each row: thermal-only basis first, test separation up to 5 mm (up to 25 mm with a belt clip or holster), EHT v. FCC (2021) arbitrary and capricious, remanded.\n- Unnamed studies named with verified PMIDs (Zhou 2026, Shayeghan 2026, Rishabh 2026, Philips 2018, Choi 2020, Diaz-Del Cerro 2022, Jyoti 2025); one unverifiable citation removed; meningioma trend restated from its endpoints (about 85 percent); pmids fields synced with cited PMIDs.\n- Ramazzini credited with what it found (significant heart schwannoma in males; non-significant glial rise in females), NTP leads with its non-linear dose response; Mevissen counts corrected to 51 studies / 10 chronic bioassays (corrigendum PMID 42442967).\n- Fertility wording: high certainty for a lower pregnancy rate after male exposure (Cordelli 2024, corrected 2025, PMID 40268655); sperm count low, most other endpoints very low.\n- Hedges removed and closing questions reframed prove-first (predictions to prove).\n- Instruction lint now also flags internal qa- IDs, card/site notes, connection codes (e.g. BB1, AZ1, \"connections U1-U3\"), pipeline notes and repeated pasted sentences; 0 gated hits. release_kit blocks qa- IDs in trained replies.\n- One merged duplicate re-retired (paraphrase cap fix: a merge can no longer revive a capped sibling).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]

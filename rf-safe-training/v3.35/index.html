@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kit v3.35 · RF Safe Training Atlas</title><link rel="stylesheet" href="/app.css"></head><body><main id="main">
+<p class="mute"><a href="/rf-safe-training/">All training kits</a></p>
+<h1>RF Safe AI training kit v3.35 <span class="pill">Latest</span></h1>
+<div class="card">
+<p><a class="btn primary" href="/rf-safe-training/rfsafe-ai-training-kit-v3.35-public.tar.gz" download>Download rfsafe-ai-training-kit-v3.35-public.tar.gz</a></p>
+<p>Published 2026-11-29 · 12.8 MB · 11,180 train, 281 val, 528 SAR tool train, 23 SAR tool val, 929 preference pairs</p>
+<p>SHA-256: <code style="word-break:break-all">09febfc52f1cba6bc2d0c62edec994529c2f7283d50ccaae77fb84a61a097eca</code></p>
+<p>v3.35: no new rows; 295 edited rows (same IDs, history in records/edits.jsonl) from Curator review-013 (Z01-Z09) and review-014 (accepted AA items), plus a wider instruction lint.
+- 5G/Bluetooth cards (v3.29) rewritten as answers: no "Related cards" lists, no internal row IDs or card references; studies named with PMIDs; the 5G answers now say Sousouri 2025 (PMID 40541756) is the controlled 5G study that genotyped its volunteers, not the only one.
+- The pasted regulator paragraph in 16 v3.30-v3.34 rows rewritten for each row: thermal-only basis first, test separation up to 5 mm (up to 25 mm with a belt clip or holster), EHT v. FCC (2021) arbitrary and capricious, remanded.
+- Unnamed studies named with verified PMIDs (Zhou 2026, Shayeghan 2026, Rishabh 2026, Philips 2018, Choi 2020, Diaz-Del Cerro 2022, Jyoti 2025); one unverifiable citation removed; meningioma trend restated from its endpoints (about 85 percent); pmids fields synced with cited PMIDs.
+- Ramazzini credited with what it found (significant heart schwannoma in males; non-significant glial rise in females), NTP leads with its non-linear dose response; Mevissen counts corrected to 51 studies / 10 chronic bioassays (corrigendum PMID 42442967).
+- Fertility wording: high certainty for a lower pregnancy rate after male exposure (Cordelli 2024, corrected 2025, PMID 40268655); sperm count low, most other endpoints very low.
+- Hedges removed and closing questions reframed prove-first (predictions to prove).
+- Instruction lint now also flags internal qa- IDs, card/site notes, connection codes (e.g. BB1, AZ1, "connections U1-U3"), pipeline notes and repeated pasted sentences; 0 gated hits. release_kit blocks qa- IDs in trained replies.
+- One merged duplicate re-retired (paraphrase cap fix: a merge can no longer revive a capped sibling).</p>
+</div>
+<div id="kit-feedback"></div>
+</main><script type="module">import {chrome} from '/common.js'; import {mountFeedback} from '/feedback.js'; chrome('/rf-safe-training/'); mountFeedback(document.getElementById('kit-feedback'), {version:'3.35', showReviewer:true});</script></body></html>
