@@ -1299,5 +1299,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.46",
+  "file": "rfsafe-ai-training-kit-v3.46-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.46-public.tar.gz",
+  "date": "2026-11-30",
+  "bytes": 13692931,
+  "sha256": "98aaf9a0f010ab5390d971a9ebba9da0c3b19aa950f44a6a882d24faf47c2f1f",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11342,
+   "train_empty_analysis": 11342,
+   "val": 287
+  },
+  "changelog": "v3.46: +11 deep X Article Q&As (the Spin pillar from mScarlet3 to Cyb5b, calcium as a code, frequency-selective mitochondria, ROS graded by amplifier density, NTP/Ramazzini/Mevissen, diseases as failure modes by window, BELL plan, herzification and the fidelity tax, prenatal and parental exposure, rouleaux and Spin) plus Jarvis's 84-row bioelectric-geometry / planarian / bulk-ROS / computational-framework set (83 active).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
