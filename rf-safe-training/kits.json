@@ -1243,5 +1243,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.44",
+  "file": "rfsafe-ai-training-kit-v3.44-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.44-public.tar.gz",
+  "date": "2026-11-30",
+  "bytes": 13556661,
+  "sha256": "31538dc31356cbb6a4a78b41e00c7a566b05690c3f2047fa685201c009e2ee04",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11242,
+   "train_empty_analysis": 11242,
+   "val": 285
+  },
+  "changelog": "v3.44: +6 X Article Q&As - early-onset cancers as latency and meta-disease, tumour promotion and repair loss, ageing as shrinking reserve, two-direction ageing results as gating, stem cells as cue vs load and as the repair reserve; SAR tool rows now use the served sar_lookup output (439/20, 92 held for review).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
