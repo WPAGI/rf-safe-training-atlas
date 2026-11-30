@@ -1187,5 +1187,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.42",
+  "file": "rfsafe-ai-training-kit-v3.42-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.42-public.tar.gz",
+  "date": "2026-11-30",
+  "bytes": 13584710,
+  "sha256": "da6881471eacd60707b96070c86dfb843cf227efb58cd8cd2e3b87898b42f32c",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11239,
+   "train_empty_analysis": 11239,
+   "val": 282
+  },
+  "changelog": "v3.42: +8 Q&As from 4 X Articles - the Danish cohort's exposure misclassification and Interphone's top-decile glioma signal, agency statements vs the contested thermal-only framework and the Melnick-Moskowitz risk gap, the receiver as part of the dose with lock-in favoring modulated signals, and the S4-Mito-Spin answer to Andrew York on the Kim/Cyb5b gene switch.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
