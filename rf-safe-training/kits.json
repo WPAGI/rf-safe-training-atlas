@@ -1215,5 +1215,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.43",
+  "file": "rfsafe-ai-training-kit-v3.43-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.43-public.tar.gz",
+  "date": "2026-11-30",
+  "bytes": 13593152,
+  "sha256": "e0054dae23e1f54f3da0718dc0091ce1597f74812293ab327d4de47dd1bd4edd",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11242,
+   "train_empty_analysis": 11242,
+   "val": 283
+  },
+  "changelog": "v3.43: +4 cross-study Q&As from RF Safe's UK Biobank 'called it chance' article - call hours vs the IARC team's own DEVIN uplink measurements, the ANSES/ICNIRP disclosure gap with Huss 2007, INTERPHONE's time-compressed 3.77 as density gating, and network generations as a moving dose unit.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
