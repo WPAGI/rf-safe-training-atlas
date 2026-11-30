@@ -1159,5 +1159,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.41",
+  "file": "rfsafe-ai-training-kit-v3.41-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.41-public.tar.gz",
+  "date": "2026-11-29",
+  "bytes": 13565510,
+  "sha256": "8614acfca50594a1d99114305512817caad797269b4744429f0322dcf02a9eb2",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11231,
+   "train_empty_analysis": 11231,
+   "val": 282
+  },
+  "changelog": "v3.41: +8 Q&As from 4 X Articles - benefit as proof of non-thermal interaction (TheraBionic, 27.12 MHz), EHS as a check-engine light, skin-cell 5G nulls as predicted boundaries vs prenatal second-challenge brain studies, the Frontiers EMF causal chain and WHO-review critiques, and Levin/ceLLM interface noise with folic acid as compensation, not cure.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
