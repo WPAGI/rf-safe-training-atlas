@@ -1131,5 +1131,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.40",
+  "file": "rfsafe-ai-training-kit-v3.40-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.40-public.tar.gz",
+  "date": "2026-11-29",
+  "bytes": 13542759,
+  "sha256": "ef0a92aaee83a253c8a894ef3ad5103d07a0ee3242b5b59ec45d896ec2df5a70",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 528,
+   "sar_tools_val": 23,
+   "train": 11223,
+   "train_empty_analysis": 11223,
+   "val": 282
+  },
+  "changelog": "v3.40: +8 Q&As from 4 X Articles - aging as a meta-disease (Sinclair OSK/TET), the rouleaux Maxwell-Wagner vs spin-redox fork test, birth-cohort mortality as a meta-disease signature, and density-gated calcium-burst fidelity.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
