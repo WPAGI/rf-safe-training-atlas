@@ -1523,5 +1523,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.54",
+  "file": "rfsafe-ai-training-kit-v3.54-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.54-public.tar.gz",
+  "date": "2026-12-01",
+  "bytes": 13906269,
+  "sha256": "ae85fe3a0633d139abacf26f7b70becb008d9d3bbe9fad74b9fa2f40467e1576",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11435,
+   "train_empty_analysis": 11435,
+   "val": 287
+  },
+  "changelog": "v3.54: +11 deep source-traced Q&As from four RF Safe X articles (the ceLLM paradigm and genome geometry, the two-headed planarian and the bioelectric vector, the NTP cell phone studies with the non-linear dose response, and the bioelectric Bayesian inference machine), each quote checked verbatim against the article or PubMed abstract and each ending on a testable prediction.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
