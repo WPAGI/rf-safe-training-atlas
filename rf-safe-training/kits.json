@@ -1355,5 +1355,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.48",
+  "file": "rfsafe-ai-training-kit-v3.48-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.48-public.tar.gz",
+  "date": "2026-11-30",
+  "bytes": 13741322,
+  "sha256": "7f77a9450d0fd02e546c39f9d0c9d632e2aade627d4ea3713c121d33fa1b2581",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11362,
+   "train_empty_analysis": 11362,
+   "val": 287
+  },
+  "changelog": "v3.48: +11 deep X Article Q&As - compliance-is-not-a-safety-finding and the Melnick-Moskowitz 15-909x/8-24x benchmark-dose gap, timing-not-carrier with Cyb5b, Lai cross-domain convergence (The Standard Measures Heat); ceLLM geometry-supplies-weights, planarian attractor depth, S4-Mito-Spin receiver layer, low-fidelity as failed geometric inference (The Geometry Life Computes); conclusion-laundering and the one-point Japan-Korea null vs NTP/Ramazzini (Times of India); and ceLLM reserve as stored-geometry precision with the Sinclair epigenetic bridge.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
