@@ -1383,5 +1383,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.49",
+  "file": "rfsafe-ai-training-kit-v3.49-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.49-public.tar.gz",
+  "date": "2026-11-30",
+  "bytes": 13769048,
+  "sha256": "638954891c669b84298ee6f5591e9ee3c6be580d2efb8433758ca81d2ed33103",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11375,
+   "train_empty_analysis": 11375,
+   "val": 287
+  },
+  "changelog": "v3.49: +13 rows (train 11375) - deep ceLLM/S4-Mito-Spin x-article Q&As (S4-Mito-Spin framework three entry points, NTP non-linear dose, tumor vulnerability map, rouleaux spin pillar, three-way regulatory deadlock, meta-disease scope; ceLLM Cybernetic Cell loop/methylation-as-weight/aging-defrag/UPE feedback; CACNA1C receiver-dependent 5G sleep-EEG; Pawlak 2025 recovery clocks) with verbatim source quotes and testable predictions",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
