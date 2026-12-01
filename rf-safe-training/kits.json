@@ -1411,5 +1411,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.50",
+  "file": "rfsafe-ai-training-kit-v3.50-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.50-public.tar.gz",
+  "date": "2026-12-01",
+  "bytes": 13798453,
+  "sha256": "38264ff286f32f0c028996ecefd390ce62a6684040af96b102907d66a42e1743",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11388,
+   "train_empty_analysis": 11388,
+   "val": 287
+  },
+  "changelog": "v3.50: +13 deep source-traced x-article Q&As (TheraBionic P1 if-it-can-heal-it-can-harm, 140-Year Low-Fidelity Experiment, Low-Fidelity Biology Hypothesis, Code of Life calcium oscillations); train 11388 (+13).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
