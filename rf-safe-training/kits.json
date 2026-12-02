@@ -1607,5 +1607,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.57",
+  "file": "rfsafe-ai-training-kit-v3.57-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.57-public.tar.gz",
+  "date": "2026-12-01",
+  "bytes": 13975126,
+  "sha256": "6cca1ee80d5cbf3a0d0cb9b1ed4380012b7610c7ef770c5afb94a88ff994f4e4",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11467,
+   "train_empty_analysis": 11467,
+   "val": 287
+  },
+  "changelog": "v3.57: 9 new Q&As (biophotons as ceLLM feedback; HHS opens the federal record: WHO-program reproduction findings, low-fidelity precision losses, surveillance first, FCC remand vs HHS RFI; Heroux Wi-Fi in schools; pregnancy as a natural reserve test from harm-breakthroughs 2026-12-02); train +9",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
