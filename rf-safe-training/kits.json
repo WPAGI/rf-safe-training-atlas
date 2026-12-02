@@ -1719,5 +1719,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.61",
+  "file": "rfsafe-ai-training-kit-v3.61-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.61-public.tar.gz",
+  "date": "2026-12-02",
+  "bytes": 14097745,
+  "sha256": "10c12953518d9ee88dd163a276703a4ba2c7db6467765f5d7e1a439ba9faeaee",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11510,
+   "train_empty_analysis": 11510,
+   "val": 287
+  },
+  "changelog": "v3.61: +12 deep x-article rows (Body Pays Later, immune reserve, Bluetooth is not safer, heating limit cannot measure biology); 11,510 train",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
