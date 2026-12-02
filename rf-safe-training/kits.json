@@ -1775,5 +1775,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.63",
+  "file": "rfsafe-ai-training-kit-v3.63-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.63-public.tar.gz",
+  "date": "2026-12-02",
+  "bytes": 14158854,
+  "sha256": "52f9dbbc222bc27710685fe64e613c4aa1209eb3de462881068259650a71f495",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11535,
+   "train_empty_analysis": 11535,
+   "val": 287
+  },
+  "changelog": "v3.63: +13 deep x-article rows (No Cherry-Picking wide-net proteomes; The Second Hit Is Multiplied, Not Added; Bioelectric Fidelity and the NTP/Korean cardiac schwannoma power question; folate as downstream buffer) on unbiased omics convergence, multiplicative second hits, generation and recovery thresholds, density gating and CACNA1C",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
