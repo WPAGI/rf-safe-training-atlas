@@ -1635,5 +1635,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.58",
+  "file": "rfsafe-ai-training-kit-v3.58-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.58-public.tar.gz",
+  "date": "2026-12-02",
+  "bytes": 13995236,
+  "sha256": "0fbb95558a6e3d99630300d0c86ce4d9c0b1e59ff95a8f552c94e9776fe909ae",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11475,
+   "train_empty_analysis": 11475,
+   "val": 287
+  },
+  "changelog": "v3.58: 8 new Q&As (ceLLM atomic neural network: geometry as weights, oxidative stress ages the information; Tuysuz 2025 glioblastoma x Ahmad 2026 ovarian-cell time course as a reserve curve, RF-driven tumor apoptosis as opposite-direction support, 1.12 W/kg below the limit; infrared photobiomodulation as the beneficial mitochondrial lever; reserve is precision not supplements; cells file unexpected pulsed input as stress); train +8",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
