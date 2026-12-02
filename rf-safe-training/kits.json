@@ -1691,5 +1691,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.60",
+  "file": "rfsafe-ai-training-kit-v3.60-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.60-public.tar.gz",
+  "date": "2026-12-02",
+  "bytes": 14067451,
+  "sha256": "3d443c8163dcf480a3af3354fdffc842e01eb43b21904d96b1896ce6f192fa92",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11498,
+   "train_empty_analysis": 11498,
+   "val": 287
+  },
+  "changelog": "v3.60: 10 new Q&As from four RF Safe X articles (the field raises the dose of mercury, nickel and magnetite; Triple M hot spots vs 1-gram averaging; dose-raising spreads load across organs; sunscreen photocatalysis and brain metals; repeat-DNA silencing as a fourth reserve layer paid from the methyl and energy budget; oxidant vs calcium-first rescue test; opposite-direction epigenetic shifts as support; dividing-cell pools stall without dying; stress alarm resets while misfolding grows; two-tier receiver) plus Curator review-017 edits (88 rows: varied prediction openers, PMIDs/TR numbers, Fernandez 2018 citation, EHT v. FCC named); train +10",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
