@@ -1803,5 +1803,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.64",
+  "file": "rfsafe-ai-training-kit-v3.64-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.64-public.tar.gz",
+  "date": "2026-12-02",
+  "bytes": 14182880,
+  "sha256": "0ce1834e2ee3114328a9a706df461ff40f031fdcba90241e40b808388012633d",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11546,
+   "train_empty_analysis": 11546,
+   "val": 287
+  },
+  "changelog": "v3.64: +11 deep x-article rows (Your Headache Might Be a Warning Light: headache as an early reserve signal and the rest-brake studies; What Prenatal Phone Studies and a Three-Month Retest Suggest: ovarian follicle reserve, persistence after exposure ends, the receiver as a reproducible trait; Wireless Radiation and Biological Fidelity - What HHS Must Investigate Now: SAR vs information, modulation at matched SAR, NTP non-linear dose and the two-lab schwannoma convergence, Cyb5b and density gating, the folate gate and TheraBionic) plus one new wiki heart-brain time-course study",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
