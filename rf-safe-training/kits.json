@@ -1999,5 +1999,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.71",
+  "file": "rfsafe-ai-training-kit-v3.71-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.71-public.tar.gz",
+  "date": "2026-12-03",
+  "bytes": 14298760,
+  "sha256": "7e213d2b67214b497dce33d9fa702181bf21b39bcb7e85d1e809dce5c538fc54",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11589,
+   "train_empty_analysis": 11589,
+   "val": 287
+  },
+  "changelog": "Add 4 deep Q&As from three RF Safe X articles: EMF, ROS and Mitochondrial Dysfunction (two ROS entry routes, ferritin/Fenton to TRPV1/TRPV4 calcium and ETC electron slip, Mundell 2024, Chen 2024, Sherrard 2018; Lameth 2025 5G 3.5 GHz behaviour unchanged while mitochondrial-genome transcripts track the higher-SAR cortex), Fields, Photons, Water (radical-pair spin chemistry as the no-heat route, Usselman 2016), and T-rays and Human Melanoma Cells (2.3 THz moves respiratory chain, ATP synthase and lipid rafts beyond an IR heating control, Butikova 2025; 6G above 100 GHz).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
