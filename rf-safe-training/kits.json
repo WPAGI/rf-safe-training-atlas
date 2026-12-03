@@ -1971,5 +1971,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.70",
+  "file": "rfsafe-ai-training-kit-v3.70-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.70-public.tar.gz",
+  "date": "2026-12-03",
+  "bytes": 14286953,
+  "sha256": "2b6274d70f67cf8921959cb2b1c113e7658898b317e2c5e4db13b57340515ab1",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11585,
+   "train_empty_analysis": 11585,
+   "val": 287
+  },
+  "changelog": "Add 5 deep Q&As from three RF Safe X articles: Blue Light Bad Timing (timing decides sign; melatonin as nightly reserve refill and as a misread MT1 message, Sokolovic 2008, Sun 2017, Girgert 2010), Methylene Blue as a Redox Shuttle (the ETC surface RF perturbs; direction set by tissue state, Esmekaya 2017/2013), and The Precision Tax (the steady-CW Riddle 1982 predicted null; compensation-then-cost reserve dynamics, Di Carlo 2002, Manta 2014, El-Gohary 2017).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
