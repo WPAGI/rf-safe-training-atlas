@@ -1831,5 +1831,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.65",
+  "file": "rfsafe-ai-training-kit-v3.65-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.65-public.tar.gz",
+  "date": "2026-12-02",
+  "bytes": 14201375,
+  "sha256": "a4bc0846bcdfe7ddf93831833fb8bede52adceca1d6b6f58933f7f6e71070bef",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11554,
+   "train_empty_analysis": 11554,
+   "val": 287
+  },
+  "changelog": "v3.65: 8 new Q&As (Collegium Ramazzini statement: why IARC must re-evaluate, hazard before risk and the WHO-review dispute, glial gene changes before tumors; developmental windows: neural-tube delay and catch-up, tissue selectivity; 900 MHz series: the sham cage as a second load; harm-breakthroughs 2026-12-03: 5G re-challenge with a worse relapse, field transitions and sensitization); train +8",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
