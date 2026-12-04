@@ -2055,5 +2055,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.73",
+  "file": "rfsafe-ai-training-kit-v3.73-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.73-public.tar.gz",
+  "date": "2026-12-03",
+  "bytes": 14325284,
+  "sha256": "0b0bfdd16a0d15d924528497f42609db52866f4571bf71da59652a4a21d31c17",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11597,
+   "train_empty_analysis": 11597,
+   "val": 287
+  },
+  "changelog": "v3.73: +3 deep x-article Q&As (bioelectricity/TheraBionic voltage control layer; EMF-as-amplifier reserve-and-load with Lerchl 2015; Brown rouleaux published-vs-video + genotype responder design)",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
