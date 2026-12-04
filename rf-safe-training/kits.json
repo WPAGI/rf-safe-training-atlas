@@ -2083,5 +2083,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.74",
+  "file": "rfsafe-ai-training-kit-v3.74-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.74-public.tar.gz",
+  "date": "2026-12-04",
+  "bytes": 14338540,
+  "sha256": "abbec75e33c2b8fcb6f1dda715ccd2e2db3951c141fe845df3fb044d486df1c0",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11602,
+   "train_empty_analysis": 11602,
+   "val": 287
+  },
+  "changelog": "v3.74: +5 deep x-article Q&As (astrocyte calcium memory web + Maskey 835 MHz; memory capacity as reserve with Lameth 5G; base-station chromosomal aberrations non-thermal Gulati/Sailo; microtubule field coupling either-way with TTFields; 5G-mitochondria-autoimmunity reserve with mito-DAMPs)",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
