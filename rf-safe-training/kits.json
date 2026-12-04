@@ -2195,5 +2195,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.78",
+  "file": "rfsafe-ai-training-kit-v3.78-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.78-public.tar.gz",
+  "date": "2026-12-04",
+  "bytes": 14405518,
+  "sha256": "14fe3eb9aeb9fcf5d206d16129201a0878e1638a30979f779bff382d4b2b46f0",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11624,
+   "train_empty_analysis": 11624,
+   "val": 287
+  },
+  "changelog": "+4 x-article Q&As: Cyb5b rhythmic-calcium dial read both directions for aging, senescence chain as five testable steps, Interphone top decile (about 27 min a day) with reserve and load, SAR as a heating-only test with the test-distance gap",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
