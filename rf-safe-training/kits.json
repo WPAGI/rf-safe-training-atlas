@@ -2139,5 +2139,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.76",
+  "file": "rfsafe-ai-training-kit-v3.76-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.76-public.tar.gz",
+  "date": "2026-12-04",
+  "bytes": 14373535,
+  "sha256": "c274dfc2458c69f86df7a0ff3d5398bb88f150f7c0f7a65171c7e30575ae8d45",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11614,
+   "train_empty_analysis": 11614,
+   "val": 287
+  },
+  "changelog": "+9 x-article Q&As: heat-limit-vs-biological-safety logic, NTP non-linear dose response + WHO-commissioned metric question, oxidative-stress review (continuous wave, effects both directions), bioelectric terrain (Levin, George and Bates), autism allostatic load (Herbert and Sage), ceLLM foundations chain, TheraBionic Costa trial, S4-Mito-Spin accelerant-not-sole-cause, library dashboard; ships review-019 edits",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
