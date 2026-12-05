@@ -2251,5 +2251,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.80",
+  "file": "rfsafe-ai-training-kit-v3.80-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.80-public.tar.gz",
+  "date": "2026-12-04",
+  "bytes": 14479945,
+  "sha256": "077f040156b8d54fc3e6be48cd853ff7203f018fd514366e6238545e49998ddb",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11635,
+   "train_empty_analysis": 11635,
+   "val": 287
+  },
+  "changelog": "+5 x-article Q&As: unmodulated 1.8 GHz carrier hormetic ROS genes (Dahon 2025) + spin/mito link to Bajtos sign reversal; HEK293 effect far below ICNIRP, limits shortcomings and biomarker gate; metabolic shared bottlenecks and lost sleep rebound (Masoumi, Bosquillon de Jenlis); prenatal metabolic set-points, no supplement rescue (Altun, Koc, Bijlsma); endocannabinoid stress buffer as reserve (Sun 2025 CB1R)",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
