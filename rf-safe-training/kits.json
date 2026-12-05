@@ -2307,5 +2307,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.82",
+  "file": "rfsafe-ai-training-kit-v3.82-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.82-public.tar.gz",
+  "date": "2026-12-05",
+  "bytes": 14502751,
+  "sha256": "282e5a646d752ce4691213aff4da294387a990443d1d14fee74cdefe9dcdca79",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11642,
+   "train_empty_analysis": 11642,
+   "val": 287
+  },
+  "changelog": "v3.82: +3 x-article rows (v382-x): Neural Rhythms (Torkan 2025 80-study EEG map + Huber 2002 pulse-modulation-necessary + Perentos 2007 lower-distribution null as density gating; Ferreri 2006 TMS inhibition margin with limits shortcomings), Hidden Cost of 5G (Seewooruttun 2025 PRDM16 + Pelletier 2013 / Mai 2021 cold-defense: brown-fat reserve and load).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
