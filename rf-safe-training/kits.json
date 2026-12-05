@@ -2223,5 +2223,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.79",
+  "file": "rfsafe-ai-training-kit-v3.79-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.79-public.tar.gz",
+  "date": "2026-12-04",
+  "bytes": 14464812,
+  "sha256": "312e1a163487ab139e78d282c5b8ff7dcc38fa8a6c42070e7ab242a1450259e5",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11630,
+   "train_empty_analysis": 11630,
+   "val": 287
+  },
+  "changelog": "v3.79: +6 deep x-article Q&As (pulsed-reckoning fidelity stressor + no-proven-harm/TheraBionic/EHT v. FCC, mythical-belt-clip 0 mm testing + fix-the-test, EMR Syndrome -> low-fidelity state + sensitivity-is-receiver-biology/CACNA1C)",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
