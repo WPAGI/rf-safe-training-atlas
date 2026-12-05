@@ -2279,5 +2279,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.81",
+  "file": "rfsafe-ai-training-kit-v3.81-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.81-public.tar.gz",
+  "date": "2026-12-05",
+  "bytes": 14492406,
+  "sha256": "70d688a7c0a38e07d7547cb4d529d1a77676c54492b64a9277c6abc805f7a646",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11639,
+   "train_empty_analysis": 11639,
+   "val": 287
+  },
+  "changelog": "v3.81: +4 x-article rows (v381-x): De Facto Standard (Lai low-intensity file vs ICNIRP limits; domain-gradient meta-disease), Pulse of Destruction (NTP/Ramazzini tumor concordance + Brooks 2024 genetic profiling), Terahertz vs cancer (Rytik 2025, both-directions + TheraBionic).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
