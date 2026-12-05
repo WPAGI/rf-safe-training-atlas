@@ -2363,5 +2363,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.84",
+  "file": "rfsafe-ai-training-kit-v3.84-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.84-public.tar.gz",
+  "date": "2026-12-05",
+  "bytes": 14515330,
+  "sha256": "d0673d85da8a3c961d19a2d00b6430a8679fe13e69667438c81e10c180cf6390",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11648,
+   "train_empty_analysis": 11648,
+   "val": 287
+  },
+  "changelog": "v3.84: +3 deep Q&As from X Articles: French young-adult cancer registry as a meta-disease signature, glioblastoma line with registry-named EMF, and EHS as a genotype-by-waveform precision-physiology agenda (train 11648).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
