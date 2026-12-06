@@ -8,7 +8,7 @@ export function chrome(active){
   const f=document.createElement('footer');f.innerHTML=`RF Safe Training Atlas, v3.1 training set (latest batch dated 2026-11-26). Training kit downloads: <a href="/rf-safe-training/">/rf-safe-training/</a>. Built from RF Safe's own records: the Harm Mechanism Map, the Biological Reserve Thesis, rfsafe.org study pages and PubMed-checked abstracts. RF Safe is a brand of Quanta X Technology LLC. Q&A links are stable: <code>/qa/?id=qa-…</code>.`;
   document.body.append(f);
 }
-export const V='33d3c55139';
+export const V='a057f5ba24';
 let _atlas;export async function atlas(){return _atlas||(_atlas=fetch('/data/atlas.json?v='+V).then(r=>r.json()))}
 let _index;export async function index(){return _index||(_index=fetch('/data/index.json?v='+V).then(r=>r.json()))}
 const shardCache={};export async function getQA(id){const k=id.slice(3,5);if(!shardCache[k])shardCache[k]=fetch(`/data/qa/${k}.json?v=${V}`).then(r=>r.ok?r.json():{});return (await shardCache[k])[id]}
