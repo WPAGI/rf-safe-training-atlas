@@ -2559,5 +2559,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.91",
+  "file": "rfsafe-ai-training-kit-v3.91-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.91-public.tar.gz",
+  "date": "2026-12-06",
+  "bytes": 14612085,
+  "sha256": "78c1c8b044f09fd118ea40762b17ef424b34d33b8477ec040955ef57225fbb0e",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11686,
+   "train_empty_analysis": 11686,
+   "val": 287
+  },
+  "changelog": "5 deep Q&As from 3 X articles: AM404/sodium-channel bioelectric code with Echchgadda Coskun Bertagna Kruth, hertzification timeline with CDC ADDM 1 in 31, Beutner mitochondrial bell-shaped radical-pair Spin step, VGCC limits shortcomings, CDC milestones as meta-disease with Divan Aldad Sage-Burgio; ships Jarvis v3.90 Mevissen/Pietramala/MEL edits",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
