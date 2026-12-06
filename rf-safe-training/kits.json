@@ -2587,5 +2587,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.92",
+  "file": "rfsafe-ai-training-kit-v3.92-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.92-public.tar.gz",
+  "date": "2026-12-06",
+  "bytes": 14623251,
+  "sha256": "1a82102836874e80add3c0d71f82a2776b51dd94e74c30556b699e432a152474",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11691,
+   "train_empty_analysis": 11691,
+   "val": 287
+  },
+  "changelog": "5 deep Q&As from 3 X articles: thermal-only standards binder (oxidative stress 93 of 100 studies with the ion-channel mechanism, child absorption with WHO-commissioned animal cancer high-certainty findings, funding-source bias in mixed literature, all with limits shortcomings) and two ceLLM articles (DNA resonant-mesh geometry as weights, disease as corrupted information under reserve and load)",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
