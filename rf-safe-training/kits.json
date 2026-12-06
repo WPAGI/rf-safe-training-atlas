@@ -2447,5 +2447,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.87",
+  "file": "rfsafe-ai-training-kit-v3.87-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.87-public.tar.gz",
+  "date": "2026-12-05",
+  "bytes": 14549939,
+  "sha256": "b416647decdd5c7b5b265f0f2b4d9297adc5bec7667b0988dc8dc5c08bb59624",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11662,
+   "train_empty_analysis": 11662,
+   "val": 287
+  },
+  "changelog": "5 new continuous X-article rows: de novo mutation load and the gonadal sperm route (Iossifov 2014, De Iuliis 2009), entropic waste at conception and trait-continuity test, and the male-fertility convergence ladder",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
