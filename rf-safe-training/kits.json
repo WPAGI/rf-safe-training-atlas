@@ -2699,5 +2699,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.96",
+  "file": "rfsafe-ai-training-kit-v3.96-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.96-public.tar.gz",
+  "date": "2026-12-07",
+  "bytes": 14690400,
+  "sha256": "fa9d1eb1000e83867e55a490d1946b44b4db267316ab1518692451b00886a8ea",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11717,
+   "train_empty_analysis": 11717,
+   "val": 287
+  },
+  "changelog": "v3.96: +5 x-article rows (v396-x) from the X Article archive - prenatal combined-load and human pregnancy-duration cohorts (Othman, Tsarna, Boileau), HRV autonomic reserve (Ekici, Alassiri, Saili, Bellieni), and DNA/gene-expression stem-cell receiver + modulation-decides null (Markova, Valbonesi, Franzellitti).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
