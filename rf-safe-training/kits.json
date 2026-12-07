@@ -2727,5 +2727,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.97",
+  "file": "rfsafe-ai-training-kit-v3.97-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.97-public.tar.gz",
+  "date": "2026-12-07",
+  "bytes": 14701499,
+  "sha256": "cdb7a0c3be0aebf077945e1a71d8ab19f092fe3e12109bef3e3d92bd9ce7ee9f",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11722,
+   "train_empty_analysis": 11722,
+   "val": 287
+  },
+  "changelog": "v3.97: +5 x-article rows (v397-x) from the X Article archive - male fertility Spock3-MMP2-BTB cumulative threshold and juvenile ROS apoptosis (Yu, Simaiova, Liu), stacked everyday fertility load (Radwan, Zilberlicht, Li), brain-tumor latency/laterality and HPA density vs weekly predicted-null (Levis, Lonn, Shahabi, Grafstrom); ships review-022 AI01-AI04 edits.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
