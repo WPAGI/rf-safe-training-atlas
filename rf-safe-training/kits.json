@@ -2783,5 +2783,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.99",
+  "file": "rfsafe-ai-training-kit-v3.99-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.99-public.tar.gz",
+  "date": "2026-12-07",
+  "bytes": 14724474,
+  "sha256": "f8b3b61695b35d3684d4cbebc4e3f944b3496e722d91d3968daf937ea586082f",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11732,
+   "train_empty_analysis": 11732,
+   "val": 287
+  },
+  "changelog": "v3.99: +5 x-article rows (v399-x) from the X Article archive - FDA 1997 Markey letter unknowns/modulation and Lai-Singh spin-trap melatonin block, Repacholi E mu-Pim1 pulsed lymphoma second hit, Aghaa Iraq LTE frequency-differential hematology at 0.974 W/kg, Lindqvist MISS sun-avoidance mortality as light-signal reserve.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
