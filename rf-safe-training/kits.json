@@ -2755,5 +2755,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.98",
+  "file": "rfsafe-ai-training-kit-v3.98-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.98-public.tar.gz",
+  "date": "2026-12-07",
+  "bytes": 14712687,
+  "sha256": "9d3a82c6a596eaa832eb9237921be35ae32f7da1feda2405059f30c9b1c22f4d",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11727,
+   "train_empty_analysis": 11727,
+   "val": 287
+  },
+  "changelog": "v3.98: +5 x-article rows (v398-x) from the X Article archive - tower-adjacent permanent chromosomal aberrations and power-density micronuclei (Gulati, Zothansiama), LPS second-hit amplifier cortex papers (Lameth, Occelli), CERENAT heavy-user/occupational-urban threshold (Coureau), Interphone top-decile x Miller Group 1 update with limits compose.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
