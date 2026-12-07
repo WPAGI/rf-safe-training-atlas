@@ -2643,5 +2643,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "3.94",
+  "file": "rfsafe-ai-training-kit-v3.94-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v3.94-public.tar.gz",
+  "date": "2026-12-06",
+  "bytes": 14665329,
+  "sha256": "fae034b8c1c356d13c788581fdebda9af901668fe553f28f3ac6f8de4f4bbe15",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11707,
+   "train_empty_analysis": 11707,
+   "val": 287
+  },
+  "changelog": "v3.94: +7 Q&As from 3 John Coates articles - the Dec 6 'Your Cells Aren't Running Out of Fuel' precision/reserve synthesis, CYB5B dual-roles nnEMF target, and the Treder 2025 bumble-bee Wi-Fi study",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
