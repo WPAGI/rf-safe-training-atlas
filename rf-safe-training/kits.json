@@ -2811,5 +2811,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.00",
+  "file": "rfsafe-ai-training-kit-v4.00-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.00-public.tar.gz",
+  "date": "2026-12-07",
+  "bytes": 14735182,
+  "sha256": "645c116c383cfbe059848c225497f2e673613376839fbdbdf290501ba85a7cc6",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11736,
+   "train_empty_analysis": 11736,
+   "val": 287
+  },
+  "changelog": "v4.00: +4 x-article rows (v400-x) from the X Article archive - Kizilcay 2025 frequency-gated rabbit blood-brain barrier (1800 null, 2100 MHz shift) with Salford 2003, bottom-edge antennas and the thyroid test gap with the 2025 juvenile-rat thyroid study, Zufry 2023 duration-graded thyroid suppression, and Levin bioelectric fields vs pulsed RF with Brooks 2024 glioma genetics.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
