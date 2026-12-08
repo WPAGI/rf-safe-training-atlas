@@ -2839,5 +2839,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.01",
+  "file": "rfsafe-ai-training-kit-v4.01-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.01-public.tar.gz",
+  "date": "2026-12-07",
+  "bytes": 14745680,
+  "sha256": "750c54b65ecdfbbce54e3f88e5a1dedc7f75790066c0c9be2daa5eeb2dbaa27b",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11739,
+   "train_empty_analysis": 11739,
+   "val": 287
+  },
+  "changelog": "v4.01: +3 x-article rows (v401-x) from the X Article archive - Divan 2008 and Birks 2017 five-cohort prenatal phone-use gradient for hyperactivity/inattention, Morokuma 2017 space-station planarians with Van Huizen 2019 weak-field stem-cell growth as the geomagnetic variable, and Agarwal 2008 hours-graded semen decline with De Iuliis 2009 SAR-stepped sperm ROS and DNA fragmentation.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
