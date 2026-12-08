@@ -2867,5 +2867,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.02",
+  "file": "rfsafe-ai-training-kit-v4.02-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.02-public.tar.gz",
+  "date": "2026-12-08",
+  "bytes": 14768772,
+  "sha256": "b37ca8c33e93838830fecfe16621bc608cb44367569d3abbdb3b3a220bb31a3f",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11746,
+   "train_empty_analysis": 11746,
+   "val": 287
+  },
+  "changelog": "v4.02: +7 x-article rows (v402-x) from 6 X Archive articles - Almasiova 2025 Wi-Fi embryonic-kidney window and its thermal assumption vs dose, Jovanovic 2025 titanium mandible plate with Virtanen 2005 implant density gating, Wiart 2008 child 1 g peripheral-brain age window, Iversen 2025 CRY2-TRPC1 spin-to-channel receiver with Yoshii 2009, Fejes 2005 and Dama 2013 pocket fertility gradient, and Nevison 2020/Gallin 2025 autism demographic repatterning as an exposure-registry test.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
