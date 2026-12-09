@@ -2895,5 +2895,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.03",
+  "file": "rfsafe-ai-training-kit-v4.03-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.03-public.tar.gz",
+  "date": "2026-12-09",
+  "bytes": 14777505,
+  "sha256": "1f682fd91b30533f509c4ca7d99636d618d550470a64e67674fdfe3c3cfd1561",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11748,
+   "train_empty_analysis": 11748,
+   "val": 287
+  },
+  "changelog": "v4.03: +2 rfsafe.com article rows (v403-w) from the Dec 6 2026 rfsafe.com article 'How a father's promise led RF Safe from the millimeters in a phone test to the timing of a sleeping brain' (quiz 155248) - the phone-test millimeters vs sleeping-brain timing arc (Liu 2021 pulsed-vs-unmodulated mouse sleep with Sousouri 2025 CACNA1C 5G spindle shift and the authors' SAR-gradient lead) and the article's three-readout pattern (Sousouri rhythm, Smith-Roe 2020 NTP frontal-cortex DNA damage, Avendano 2012 and Dasdag 2015 sperm function and DNA fragmentation) as one pulsed-vs-CW protocol.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
