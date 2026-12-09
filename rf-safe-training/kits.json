@@ -3007,5 +3007,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.07",
+  "file": "rfsafe-ai-training-kit-v4.07-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.07-public.tar.gz",
+  "date": "2026-12-09",
+  "bytes": 14830268,
+  "sha256": "0fc8d2c87a9095337d07c299fe0db19bd4aafa927a441c41de72af9a49c7df80",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11764,
+   "train_empty_analysis": 11764,
+   "val": 287
+  },
+  "changelog": "v4.07: +5 X-article rows (v407-x) - Sailo 2025 (PMID 40485071) Mizoram home power density sole symptom predictor at 5-8 mW/m2 x Zothansiama 2017 (PMID 28777669) GSH/CAT/SOD spent with power density; under-40 inflammation = lifetime load/meta-disease; Bajtos 2025 (PMID 40575091) fibrosarcoma growth sign-flip at 250 nT/0.5 Hz windows x Austvold/Usselman 2024 (PMID 38370016) ETF flavoenzyme superoxide/H2O2 partition = Spin->Mito; Jamaludin 2025 (PMID 40002366) 4h Wi-Fi worst sperm damage with 8-24h recovery x Durdik 2019 (PMID 31700008) UMTS ROS peak at 1h; Korean ICAS same NTP cardiac schwannoma lineage underpowered, Young Hwan Ahn ICNIRP named.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
