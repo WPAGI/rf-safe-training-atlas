@@ -2979,5 +2979,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.06",
+  "file": "rfsafe-ai-training-kit-v4.06-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.06-public.tar.gz",
+  "date": "2026-12-09",
+  "bytes": 14811346,
+  "sha256": "41688ce09196c354b80e1b5346c0554e212caa35cfee4b29bc117db35e1604f3",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11759,
+   "train_empty_analysis": 11759,
+   "val": 287
+  },
+  "changelog": "v4.06: +4 X-article rows (v406-x) - Martel 2023 (PMID 36681118) circadian clock entrained by earth EMFs via retinal cryptochrome radical pairs + magnetite, wireless pollution as disruptor, inflammation worst in old/diseased = reserve; Carter 2016 (PMID 27802500) access-without-use OR 1.79 inadequate sleep after excluding EMR studies; Solek 2018 (PMID 29886390) aloe juice restores EMF-spent antioxidant reserve in spermatogenic cells (opposite-direction) x Solek 2017 (PMID 28323003) pulsed/continuous EMF p53/p21 apoptosis; Bhatt 2017 (PMID 27759027) kindergarten downlink load x Thomas 2010 (PMID 19960235) Bavarian personal-dosimeter conduct ORs far below heating limits.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
