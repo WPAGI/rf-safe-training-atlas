@@ -2923,5 +2923,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.04",
+  "file": "rfsafe-ai-training-kit-v4.04-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.04-public.tar.gz",
+  "date": "2026-12-09",
+  "bytes": 14785217,
+  "sha256": "743152ccc55e4b20a7ef229a54136d0edea26690465862916fddf23ccf712361",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11751,
+   "train_empty_analysis": 11751,
+   "val": 287
+  },
+  "changelog": "v4.04: +3 X-article rows (v404-x) - Mailankot 2009 PMID 19578660 GSM rat sperm: motility -40% with glutathione reserve falling more in the epididymis than the testis, temperature unchanged; Peng & Jou 2010 PMID 20649555 mitochondrial calcium-ROS feedforward loop as the Mito amplifier in S4-Mito-Spin; Ikeya & Woodward 2021 PMID 33397812 native untreated-cell flavin radical-pair magnetic sensitivity x Burd 2026 PMID 41851455 engineered in-vivo RF radical-pair control (Spin receiver). Also ships Curator review-023 same-ID edits (AJ01-AJ07, 17 train rows).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
