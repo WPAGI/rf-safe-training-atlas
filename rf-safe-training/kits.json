@@ -3175,5 +3175,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.13",
+  "file": "rfsafe-ai-training-kit-v4.13-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.13-public.tar.gz",
+  "date": "2026-12-11",
+  "bytes": 14904988,
+  "sha256": "5ab1e1a52b87fb8c868b631122802fa04c25b6c0848e899668cc7fbad2b35c37",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11787,
+   "train_empty_analysis": 11787,
+   "val": 287
+  },
+  "changelog": "v4.13: +3 nightly rows (v413-n) - Jarvis harm-breakthroughs 2026-12-10 Miao 2025 (PMID 41048265) 1950 MHz GSM at one SAR, continuous vs 1 h on/1 h off: continuous drains glutathione in TM3 Leydig cells, intermittent spares it and depletes ADP/purines (Erdem 2017 PMID 28534099 ELF schedule parallel) = exposure schedule is its own dose axis; receiver metabolic load (Leydig vs GC-1 spermatogonia) sets how much reserve is spent; John's Dec 10 red-herring X post x Miao = a null is a red herring only when the design can't reach the claimed harm. ICNIRP 2020 (PMID 32167495) members named.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
