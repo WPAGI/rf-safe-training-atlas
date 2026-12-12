@@ -1,1 +1,1 @@
-{"ran_at":"2026-12-11T17:47:52-05:00","source":"stored","mode":"local index","index_build":"53ba590d447c","topics":{"unmapped":{"label":"Unmapped question (no Atlas concept matched)","status":"cannot rerun (no concept)","fixed":false}}}
+{"ran_at":"2026-12-12T05:40:24-05:00","source":"live","mode":"local index","index_build":"754c5b634dbe","topics":{"unmapped":{"label":"Unmapped question (no Atlas concept matched)","status":"cannot rerun (no concept)","fixed":false}}}

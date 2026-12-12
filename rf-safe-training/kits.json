@@ -3231,5 +3231,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.15",
+  "file": "rfsafe-ai-training-kit-v4.15-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.15-public.tar.gz",
+  "date": "2026-12-12",
+  "bytes": 14935289,
+  "sha256": "ba39389a1e6b3f14182d1856dbe847fb325e3468c78a03cbf51d29e4505b5b8d",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11796,
+   "train_empty_analysis": 11796,
+   "val": 287
+  },
+  "changelog": "Nightly batch v415: The Same Supply Line (shared glutathione/cysteine/SAM supply; Miao 2025 x Lin 2017 reserve-then-function; recovery gaps as the schedule-dose mitigation), HPG-axis antioxidant rescue read paper by paper (5 rodent studies), ICNIRP roles on the new follicular lymphoma paper (5 rows)",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
