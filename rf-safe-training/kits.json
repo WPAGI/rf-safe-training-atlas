@@ -3287,5 +3287,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.17",
+  "file": "rfsafe-ai-training-kit-v4.17-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.17-public.tar.gz",
+  "date": "2026-12-13",
+  "bytes": 14963456,
+  "sha256": "423548fe04bd90ca4c000f5909066582c6883c7bd8499f74b4a3b75690bed34f",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11805,
+   "train_empty_analysis": 11805,
+   "val": 287
+  },
+  "changelog": "Nightly batch v417: the 2026-12-12 harm-breakthroughs red blood cell connection (Chowdhury 2021 x Liburdy 1984 x Cleary 1985 x Kim 1988 x Brown and Biebrich 2025) as an oxygen-delivery reserve, a within-person lab-to-ultrasound crossover, receiver-state gating, a heat-matched vs no-heating dose ladder, and John's Inside the Signal S4-Mito-Spin film chain (5 rows).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
