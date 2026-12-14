@@ -3371,5 +3371,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.20",
+  "file": "rfsafe-ai-training-kit-v4.20-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.20-public.tar.gz",
+  "date": "2026-12-14",
+  "bytes": 15006840,
+  "sha256": "6d4afe2ea889a04f56b6003774c7e5bc4f6c2b4c1401c628813f211eb1629908",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11818,
+   "train_empty_analysis": 11818,
+   "val": 287
+  },
+  "changelog": "Adds 5 deep Q&As (batch v420-x) from four X Articles: RF-EMF limits 200x too high (Melnick and Moskowitz 2026 benchmark-dose, Melnick 2025, Pall 2013, NTP non-linear, TheraBionic P1; Danish registry load-sum fingerprint), Yale prenatal exposure (Aldad 2012, Divan 2008, Sudan 2016), metabolism and food intake (Wardzinski 2022, Santini 2018) and de novo mutations / germline mito ROS; ships Review-028 AO01-AO06 edits.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
