@@ -3427,5 +3427,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.22",
+  "file": "rfsafe-ai-training-kit-v4.22-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.22-public.tar.gz",
+  "date": "2026-12-15",
+  "bytes": 15037110,
+  "sha256": "017f0e20d73a45995a182e72468b550afa9b710a48bdd74c55d28362a5cc931f",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11827,
+   "train_empty_analysis": 11827,
+   "val": 287
+  },
+  "changelog": "Adds 4 deep Q&As (batch v422-x) from four X Articles: Zurich 5G sleep spindles gated by CACNA1C genotype (Sousouri 2025, Pall 2013), low-fidelity signaling as a measurable quantity, the 3.5 GHz mouse transcriptome (Lameth 2025, Bodewein 2026) and the WHO male-fertility review (Cordelli 2024, Solek 2018); ships Review-029 AP01-AP05 edits.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
