@@ -3539,5 +3539,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.26",
+  "file": "rfsafe-ai-training-kit-v4.26-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.26-public.tar.gz",
+  "date": "2026-12-17",
+  "bytes": 15093824,
+  "sha256": "2b8526f680e125a99f02f51767cc720a9768657caf28e44139c9c9a24d522368",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11846,
+   "train_empty_analysis": 11846,
+   "val": 287
+  },
+  "changelog": "Adds 5 deep Q&As (batch v426-x) from three RF Safe X Articles: ultra-weak photon emission as a live oxidative readout (Salari 2025 PMID 40272092), ageing as thinner reserve plus opposite-direction ELF/RF lifespan effects (Wei 2025 PMID 39818160), and the Heroux 'Collision' review (kT argument vs S4-Mito-Spin with ICBE-EMF 2022 PMID 36253855; Wi-Fi sperm duration curve, Jamaludin 2025 PMID 40002366 and Vijay 2025 PMID 40192818); ships Review-031 edits and two regulator-sentence repeat fixes.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
