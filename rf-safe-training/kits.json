@@ -3651,5 +3651,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.30",
+  "file": "rfsafe-ai-training-kit-v4.30-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.30-public.tar.gz",
+  "date": "2026-12-19",
+  "bytes": 15157370,
+  "sha256": "01abbbe6bfa82f672455175a63a56226a75b311df9b98c836eda27f64725d742",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11867,
+   "train_empty_analysis": 11867,
+   "val": 287
+  },
+  "changelog": "Batch v430-x: 6 reviewed Q&As from 4 X Articles (entropic-waste/ceLLM neurodevelopment, Yale Aldad 2012 prefrontal mEPSCs, PL 90-602 vs Section 704, Russian 130-yr EMF legacy vs WHO Karipidis, Lai & Singh 1995 pulsed vs CW DNA breaks, BioInitiative 4-pillar convergence) + Review-033 curator edits.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
