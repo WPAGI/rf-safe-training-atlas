@@ -3679,5 +3679,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.31",
+  "file": "rfsafe-ai-training-kit-v4.31-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.31-public.tar.gz",
+  "date": "2026-12-20",
+  "bytes": 15169317,
+  "sha256": "19bbbf5088ed87b3d4b62380465922f9f35585967aaada994fd795f56b4e4612",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11871,
+   "train_empty_analysis": 11871,
+   "val": 287
+  },
+  "changelog": "Batch v431-n (2026-12-20): +4 deep Q&As from harm-breakthroughs-2026-12-19 (Falone 2017 PMID 28904402 NRF2/sirtuin doxorubicin receiver-type sign flip vs Rahimi 2026 U1; Shahin 2018 PMID 29069439 below-limit 0.0146 W/kg 2.45 GHz CRH-R1/i-NOS to iGluR/ERK/CREB memory cascade & predicted-null density gating)",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
