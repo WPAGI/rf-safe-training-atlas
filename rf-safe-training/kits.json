@@ -3707,5 +3707,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.32",
+  "file": "rfsafe-ai-training-kit-v4.32-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.32-public.tar.gz",
+  "date": "2026-12-20",
+  "bytes": 15188316,
+  "sha256": "4c3f17d4199ff6501b1484374fc9a45c5ffd206dcd5256ad89960fe06c7425fe",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11877,
+   "train_empty_analysis": 11877,
+   "val": 287
+  },
+  "changelog": "Batch v432-x (2026-12-20): +6 deep Q&As from 5 X Articles (DNA Bayesian bubble & microtubules x TheraBionic P1, Beyond Levin DNA processor vs bioelectric display, transgenerational bioelectric continuity & Section 704/PL 90-602, Phonegate 0 mm SAR testing & European glioblastoma trends, NTP non-linear evidence vs NTP Lite delay & WHO animal review, pocket-carried exposure fertility/colorectal reserve) plus Review-034 curator edits (10 rows).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
