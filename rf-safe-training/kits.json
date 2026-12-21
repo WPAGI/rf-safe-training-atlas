@@ -3735,5 +3735,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.33",
+  "file": "rfsafe-ai-training-kit-v4.33-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.33-public.tar.gz",
+  "date": "2026-12-21",
+  "bytes": 15199154,
+  "sha256": "bb0fb21f1eef1a804afb605127d0f4be6a88f5101bba6b32975914077b43e8c0",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11881,
+   "train_empty_analysis": 11881,
+   "val": 287
+  },
+  "changelog": "Batch v433-n (2026-12-21): 4 deep Q&As from harm-breakthroughs-2026-12-20 (Black 2016 TRPV4/TNF-alpha neuroma pain, Tomar 2026 skin-bacteria ROS/membrane rupture non-mitochondrial S4-Mito-Spin constraint, Zhan 2022 x Krylov 2022 bidirectional geomagnetic baseline, Pekince 2026 renal AQP3 peroxiporin/flat-BCL-2 reserve exhaustion)",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
