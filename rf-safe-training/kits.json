@@ -3791,5 +3791,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.35",
+  "file": "rfsafe-ai-training-kit-v4.35-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.35-public.tar.gz",
+  "date": "2026-12-22",
+  "bytes": 15228509,
+  "sha256": "f0bdb7dfb371a368195f6538b5a1e5fd6fc13d9d50885f8e52f3d660fd47702a",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11892,
+   "train_empty_analysis": 11892,
+   "val": 287
+  },
+  "changelog": "Batch v435-n (2026-12-22): 5 deep Q&As from harm-breakthroughs-2026-12-21 (Chokeli 2026 sub-guideline base-station RF and buccal micronuclei in 200 schoolchildren, Bektas 2026 chronic sub-FCC 3.5 GHz hippocampal E/I imbalance with thymoquinone/taurine rescue, Chauhan 2017 five-organ same-animal 2.45 GHz audit, Zura 2026 sow red blood cells at 5G frequencies x Zura 2025 x Tomar 2026 non-mitochondrial membrane effect, Jang 2019 60 Hz Th9/IL-2 mast-cell amplification).",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
