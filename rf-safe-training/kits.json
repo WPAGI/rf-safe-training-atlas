@@ -3931,5 +3931,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.40",
+  "file": "rfsafe-ai-training-kit-v4.40-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.40-public.tar.gz",
+  "date": "2026-12-24",
+  "bytes": 15322896,
+  "sha256": "4480b539ea7a63605e6cd364c78a31c2dd11966e04b3564f0ec413a692653534",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11924,
+   "train_empty_analysis": 11924,
+   "val": 287
+  },
+  "changelog": "Batch v440-x: 10 deep X-article Q&As across 5 articles (ICBE-EMF FCC/HHS filings, mobile phone litigation, Robert O. Becker bioelectricity, Starlink 800 MHz + MPTP second-hit, SEER/Melnick-Moskowitz/TheraBionic P1) + Review-038 Curator edits",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
