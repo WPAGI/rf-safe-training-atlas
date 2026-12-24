@@ -3903,5 +3903,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.39",
+  "file": "rfsafe-ai-training-kit-v4.39-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.39-public.tar.gz",
+  "date": "2026-12-24",
+  "bytes": 15294838,
+  "sha256": "3ae3ce4efe68324dbb2b316ef0b18fc5f640c2eb0985863f3d5b45dccfd5bbb0",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11914,
+   "train_empty_analysis": 11914,
+   "val": 287
+  },
+  "changelog": "Nightly v439-n (2026-12-24): +5 reviewed Q&As from harm-breakthroughs-2026-12-23 (BX1-BX5: Deniz 2017 folic acid kidney rescue, Ivanov 2011 hypomagnetic leukocyte genomic persistence, Liu 2002/2003a/2003b 50 Hz brain+liver reserve/cell-cycle/c-fos at 0.2 mT, Wang 2005 900 MHz AMPA GluR2+calcium, Bodera 2013 15-min 1800 MHz GSM antioxidant drop); 0 feedback comments; 0 new Curator proposals.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
