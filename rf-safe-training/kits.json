@@ -3987,5 +3987,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.42",
+  "file": "rfsafe-ai-training-kit-v4.42-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.42-public.tar.gz",
+  "date": "2026-12-25",
+  "bytes": 15365126,
+  "sha256": "f05c41416078bf70e78df9fcf72265177341e0bea72c8040c5f883e6fa14ecaf",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11939,
+   "train_empty_analysis": 11939,
+   "val": 287
+  },
+  "changelog": "Batch v442-x: 10 deep X-article Q&As across 5 articles (Motorola war-gaming/INTERPHONE/Danish/COSMOS, FCC 2 mm FOIA 5.2 W/kg vs ANFR/EU 2026/2003, ICNIRP/WHO overlap & Uche-Naidenko child limits, ET Docket 13-84 remand/NTP/Ramazzini/21 U.S.C. 360ii-360kk & S4-Mito-Spin, ceLLM 3D DNA weight matrix & Emmons-Bell planaria Hi-C/UPE Fidelity Readout) + Review-039 Curator edits",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
