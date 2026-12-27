@@ -4099,5 +4099,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.46",
+  "file": "rfsafe-ai-training-kit-v4.46-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.46-public.tar.gz",
+  "date": "2026-12-27",
+  "bytes": 15454121,
+  "sha256": "ca82ad21062358e2c393449375457cfe778d50257dcbe2f2a7d7a0c7c9ce1732",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11967,
+   "train_empty_analysis": 11967,
+   "val": 287
+  },
+  "changelog": "Batch v446-x: 8 deep X-article Q&As across 4 articles (Patient Zero/Hertz S4 density gating + CYB5B sterol/mARC/Th17 autoimmunity + biophoton backfeed reserve; Science of Denial EHS perception-vs-physiology CACNA1C/CYB5B + TheraBionic P1 Cav3.2 opposite-direction and ICNIRP/WHO review loop; high-certainty harm thread Mevissen/NTP non-linear dose/Cordelli pregnancy rate + pregnancy/cord-blood/ELF leukemia reserve) + Bryan Johnson longevity mitochondrial reserve and developmental/transgenerational reserve; Review-041 BB01-BB03 edits (15 edit lines) and frame_lint guards shipped.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
