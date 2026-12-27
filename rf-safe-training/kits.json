@@ -4071,5 +4071,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.45",
+  "file": "rfsafe-ai-training-kit-v4.45-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.45-public.tar.gz",
+  "date": "2026-12-27",
+  "bytes": 15424145,
+  "sha256": "34eeeaaa9caaa07219e8c3a1240e7033dc7aa2f6567dd935605c880639f5f387",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 11959,
+   "train_empty_analysis": 11959,
+   "val": 287
+  },
+  "changelog": "Batch v445-n: 5 deep Q&As from the 2026-12-26 harm-breakthroughs (CA1-CA5): Ravera 2011 Triton-abolished GPI-anchored carbonic anhydrase IV + Phelan 1994 heat-matched athermal canalicular ATPase/fatty-acid remodeling; Hekmat 2013 940 MHz 0.04 W/kg irreversible acellular calf-thymus DNA conformation; Celegen 2024 human CAKUT maternal call time/effective SAR + folic-acid protection x Kilic 2023 / Deniz 2017 rat kidney reserve; Koc 2024 zebrafish lepa/ins/pparg + Topsakal 2017 young-rat pancreas gallic-acid rescue; Tafakori 2020 mPFC theta working-memory 1-week recovery vs 4-week coding loss.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
