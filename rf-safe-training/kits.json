@@ -4239,5 +4239,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.51",
+  "file": "rfsafe-ai-training-kit-v4.51-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.51-public.tar.gz",
+  "date": "2026-12-30",
+  "bytes": 15565108,
+  "sha256": "b852a3b18d6ee69effd2e4cd10b2bc17f073a0586dd5da03bafd4c8dcca67327",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 12003,
+   "train_empty_analysis": 12003,
+   "val": 287
+  },
+  "changelog": "Adds 6 deep Q&As (batch v451-n) from the December 29, 2026 harm-breakthrough connections: methylation and folate reserve, immune exhaustion, synaptic plasticity, repair and recovery, and combined chemical and electromagnetic stress.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
