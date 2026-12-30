@@ -4267,5 +4267,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.52",
+  "file": "rfsafe-ai-training-kit-v4.52-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.52-public.tar.gz",
+  "date": "2026-12-30",
+  "bytes": 15595537,
+  "sha256": "8e1fcf211e96b51b36b110b9f617fe4e4766c864983d6ce554c4d94e3da76eef",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 12013,
+   "train_empty_analysis": 12013,
+   "val": 287
+  },
+  "changelog": "Adds 10 deep Q&As (batch v452-x) from five X Articles on neural tube development, mapping cellular timing, wireless studies from 2016 to 2020, neurological research, and the Schumann resonance, and ships Curator Review-044 edits to 16 rows.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
