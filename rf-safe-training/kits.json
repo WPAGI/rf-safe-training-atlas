@@ -4351,5 +4351,33 @@
    "eval_heldout.meta.jsonl",
    "held_for_review.jsonl"
   ]
+ },
+ {
+  "version": "4.55",
+  "file": "rfsafe-ai-training-kit-v4.55-public.tar.gz",
+  "url": "https://rf-safe-training-atlas.onrender.com/rf-safe-training/rfsafe-ai-training-kit-v4.55-public.tar.gz",
+  "date": "2027-01-01",
+  "bytes": 15672405,
+  "sha256": "de0c9edc396b76a4dac87220397203003c989e5c10024809a2a6c88b8d432a75",
+  "rows": {
+   "dpo": 929,
+   "sar_tools_train": 439,
+   "sar_tools_val": 20,
+   "train": 12038,
+   "train_empty_analysis": 12038,
+   "val": 287
+  },
+  "changelog": "Adds 8 deep Q&As (batch v455-n) from the December 31, 2026 harm-breakthrough connections: suppressed DNA repair, internal membrane leakage, mitochondrial energy loss, reduced cell adhesion, abrupt motility thresholds, and three cross-study connections.",
+  "excluded": [
+   "blind_eval/blind_eval.jsonl",
+   "blind_eval/blind_eval_questions_only.jsonl",
+   "blind_eval/generate_answers.py",
+   "blind_eval/hedge_rules.py",
+   "blind_eval/make_blind_eval.py",
+   "blind_eval/score.py",
+   "eval_heldout.jsonl",
+   "eval_heldout.meta.jsonl",
+   "held_for_review.jsonl"
+  ]
  }
 ]
